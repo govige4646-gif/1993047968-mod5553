@@ -1,0 +1,197 @@
+<Stories><List>
+	<Story Name="xian_Story_asd_wjzy">
+		<DisplayName>无尽之域</DisplayName>
+		<Desc>[NAME]无尽之域</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>进入</Display>
+				<OKResult>
+					<![CDATA[
+						me:TriggerStory("xian_Story_asd_hundun");
+					]]>
+				</OKResult>
+			</li>
+
+			<li>
+				<Display>离开</Display>
+				<OKResult>
+					
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+	<Story Name="xian_Story_asd_hundun">
+		<DisplayName>混沌</DisplayName>
+		<Desc>[NAME]混沌</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>进入混沌需要一品金丹1000000金丹灵气</Display>
+				<Condition>
+				<![CDATA[	
+					me:GetGoldLevel() == 1 and me:GetGoldValue() >= 1000000
+				]]>
+				</Condition>
+				<Tip>经历</Tip>
+				<OKResult>
+				<![CDATA[
+					me:AddMsg("[NAME]在混沌中得到混沌石。");
+					me:DropAwardItem("xian_asd_hds",1);
+					me:AddTitle("证道者", "证道者！", 4);
+				]]>
+				</OKResult>
+				<NOResult>
+				<![CDATA[	
+					me:AddMsg("[NAME]实力不足");
+				]]>
+				</NOResult>
+			</li>
+
+			<li>
+				<Display>进入时空长河需要一品金丹1000000金丹灵气</Display>
+				<Condition>
+				<![CDATA[	
+					me:GetGoldLevel() == 1 and me:GetGoldValue() >= 1000000
+				]]>
+				</Condition>
+				<Tip>经历</Tip>
+				<OKResult>
+				<![CDATA[
+					me:AddMsg("[NAME]游荡时空长河，在时空长河中得到时空砂。");
+					me:DropAwardItem("xian_asd_sks",1);
+				]]>
+				</OKResult>
+				<NOResult>
+				<![CDATA[	
+					me:AddMsg("[NAME]实力不足");
+				]]>
+				</NOResult>
+			</li>
+
+			<li>
+				<Display>离开</Display>
+				<OKResult>
+				<![CDATA[
+					me:AddMsg("随意看看1--1000为500得混沌石");
+					
+					if me:RandomInt(1, 1001) == 500 then
+						me:DropAwardItem("xian_asd_hds",1);
+						me:AddMsg("[NAME]气运逆天，捡到混沌石");
+					end
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+	<Story Name="xian_Story_asd_hdsj">
+		<DisplayName>混沌石剑</DisplayName>
+		<Desc>[NAME]混沌石剑</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>炼器</Display>
+				<Condition>
+				<![CDATA[	
+					me:GetGoldLevel() == 1 and me:GetGoldValue() >= 1000000
+				]]>
+				</Condition>
+				<Tip>炼器</Tip>
+				<OKResult>
+				<![CDATA[
+					me:DropAwardItem("xian_Item_asd_hdsj",1,"xian_asd_hds",-1,1);
+					story:RemoveBindItem();
+				]]>
+				</OKResult>
+				<NOResult>
+				<![CDATA[	
+					me:AddMsg("[NAME]实力不足");
+				]]>
+				</NOResult>
+			</li>
+		</Selections>
+	</Story>
+
+	<Story Name="xian_Story_asd_lzctzhp">
+		<DisplayName>蓝色星云</DisplayName>
+		<Desc>[NAME]蓝色星云</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>炼器</Display>
+				<OKResult>
+				<![CDATA[
+					me:DropAwardItem("xian_asd_ctzhp",1,"xian_asd_sks",-1,1);
+					story:RemoveBindItem();
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+
+	<Story Name="xian_Story_asd_dilao">
+		<DisplayName>地牢</DisplayName>
+		<Desc>地牢</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>离开</Display>
+				<OKResult>
+				</OKResult>
+			</li>
+			<li>
+				<Display>解锁奇观</Display>
+				<OKResult>
+				<![CDATA[
+					world:UnlockBuilding("Building_SleeveSpace")
+					world:UnlockBuilding("Building_SleeveSpace1")
+					world:UnlockBuilding("Building_BaBaoGongDe_Our")
+					world:UnlockBuilding("Building_QiQingQingTongShu_Our")
+					world:UnlockBuilding("Building_ZhouTianXingDouPan_Our")
+					world:UnlockBuilding("Building_WanDaoZunFaZuo_Our")
+					world:UnlockBuilding("Building_WuLongXuanJinTa_Our")
+					world:UnlockBuilding("Building_ShuShanJianChi_Our")
+					world:UnlockBuilding("Building_LingYuFeng_Our")
+					world:UnlockBuilding("Building_WanGuXieFaTan_Our")
+					world:UnlockBuilding("Building_XuanCiTianKeng_Our")
+					world:UnlockBuilding("Building_QiShaShenBei_Our")
+					world:UnlockBuilding("Building_XuanYinShengQuan_Our")
+				]]>
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+	<Story Name="xian_Story_asd_hunjinglei">
+		<DisplayName>魂经类</DisplayName>
+		<Desc>[NAME]魂经类</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>我的名字</Display>
+				<OKResult>
+					<![CDATA[
+						me:AddMsg(me.npcObj:GetName())
+						story.target:AddMsg(story.target:GetName())
+					]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display></Display>
+				<OKResult>
+					<![CDATA[
+						
+					]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>离开</Display>
+				<OKResult>
+					
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+</List></Stories>

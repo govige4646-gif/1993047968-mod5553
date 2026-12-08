@@ -1,0 +1,17 @@
+<BPQuenchingMethods><List>
+	<Def Name="xian_asd_BPQuenchingMethods_1"><!--淬炼之法-->
+		<DisplayName>古神炼体</DisplayName>
+		<Desc>每次运转此法会对目标部位进行1次标准的淬炼。</Desc> 
+		<RollCount>1</RollCount> 
+		<CycleScaleAddtion>0</CycleScaleAddtion>
+		<LabelMoreCount>9</LabelMoreCount>
+		<CostScaleAddtion>0</CostScaleAddtion>
+		<LabelCacheWeightAddtion>
+			<li Name="xian_asd_Cache55" Value="10000"/>
+			<li Name="xian_asd_Cache1" Value="5000"/>
+			<li Name="Cache1" Value="2000"/>
+			<li Name="Cache2" Value="300"/>
+		</LabelCacheWeightAddtion>
+		<SpecialFlag></SpecialFlag>
+	</Def>
+</List></BPQuenchingMethods>

@@ -1,0 +1,136 @@
+﻿<Gongs><List>
+	<Gong Name="xian_asd_hunjing">
+		<DisplayName>魂经</DisplayName>
+		<Desc>灵魂证道，圆满后灵魂不灭</Desc>
+		<SelectDesc>证道之法</SelectDesc>
+		<FiveBaseNeed>-1, -1, -1, -1, -1</FiveBaseNeed>
+		<SkillSetName></SkillSetName>
+		<ElementKind>None</ElementKind>
+		<!-- <GongKind>Soul</GongKind> -->
+		<Hide>2</Hide>  <!-- 1所有人2本门3妖兽-->  
+		<Skill> <!--chumo jiangdao guanding ciqi kaiguang cuiti bihu-->
+			<li>chumo</li>
+			<li>jiangdao</li>
+			<li>guanding</li>
+			<li>ciqi</li>
+			<li>kaiguang</li>
+			<li>cuiti</li>
+			<li>bihu</li>
+		</Skill>
+		<Magic>
+			<li>xian_asd_hunling</li>
+            <li>xian_asd_xiulianzhishu</li>
+			<li>xian_asd_kuangwu</li>
+			<li>xian_asd_shengzhang</li>
+			<li>xian_asd_linghunbumie</li>
+			<li>xian_asd_si</li>
+			<li>xian_asd_qianghua</li>
+			<li>xian_asd_changmian</li>
+			<li>xian_asd_hhcss</li>
+		</Magic>
+		
+		<Stages>
+			<Stage Name="Stage3" Level="3">
+				<DisplayName>炼精化气</DisplayName>
+				<Desc></Desc>
+				<Value>5</Value>
+				<Necks>
+					<Neck Location="0.5" Kind="None">
+						<DisplayName>炼精</DisplayName>
+						<Desc></Desc>
+						<Esoterocas>
+							<li>Esoterica_ZhenFa_1</li>
+							<li>xian_asd_jihe</li>
+						</Esoterocas>
+						<AddEsotericaMax>500</AddEsotericaMax>
+						<AddLingAbsorbSpeed>1000</AddLingAbsorbSpeed>
+						<AddLingMax>10000</AddLingMax>
+						<AddMaxAge>100</AddMaxAge>
+						<AddModifier>xian_asd_gong_hunjingdebuff</AddModifier>
+					</Neck>
+					<Neck Location="1" Kind="None">
+						<DisplayName>化气</DisplayName>
+						<Desc></Desc>
+						<AddLingAbsorbSpeed>1000</AddLingAbsorbSpeed>
+						<AddLingMax>10000</AddLingMax>
+						<AddMaxAge>100</AddMaxAge>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			<Stage Name="Stage6" Level="6">
+				<DisplayName>蓄气</DisplayName>
+				<Desc></Desc>
+				<Value>5</Value>
+				<Necks>
+					<Neck Location="0.1" Kind="None">
+						<DisplayName>蓄气小成</DisplayName>
+						<Desc></Desc>
+						<AddLingAbsorbSpeed>1000</AddLingAbsorbSpeed>
+						<AddLingMax>10000</AddLingMax>
+						<AddMaxAge>100</AddMaxAge>
+					</Neck>
+					<Neck Location="0.2" Kind="None">
+						<DisplayName>蓄气大成</DisplayName>
+						<Desc></Desc>
+						<AddLingAbsorbSpeed>1000</AddLingAbsorbSpeed>
+						<AddLingMax>10000</AddLingMax>
+						<AddMaxAge>100</AddMaxAge>
+					</Neck>
+					<Neck Location="0.5" Kind="None">
+						<DisplayName>蓄气圆满</DisplayName>
+						<Desc></Desc>
+						<AddLingAbsorbSpeed>1000</AddLingAbsorbSpeed>
+						<AddLingMax>10000</AddLingMax>
+						<AddMaxAge>100</AddMaxAge>
+					</Neck>
+					<Neck Location="1" Kind="None">
+						<DisplayName>生生不息</DisplayName>
+						<Desc></Desc>
+						<AddLingAbsorbSpeed>1000</AddLingAbsorbSpeed>
+						<AddLingMax>50000</AddLingMax>
+						<AddMaxAge>500</AddMaxAge>
+					</Neck>
+				</Necks>
+			</Stage>
+
+			<Stage Name="Stage9" Level="9">
+				<DisplayName>炼气化神</DisplayName>
+				<Desc></Desc>
+				<Value>5</Value>
+				<Necks>
+					<Neck Location="0.5" Kind="None">
+						<DisplayName>阴神</DisplayName>
+						<Desc></Desc>
+						<AddLingAbsorbSpeed>1000</AddLingAbsorbSpeed>
+						<AddLingMax>10000</AddLingMax>
+						<AddMaxAge>1000</AddMaxAge>
+					</Neck>
+					<Neck Location="1" Kind="None">
+						<DisplayName>阳神</DisplayName>
+						<Desc></Desc>
+						<AddLingAbsorbSpeed>1000</AddLingAbsorbSpeed>
+						<AddLingMax>10000</AddLingMax>
+						<AddMaxAge>3000</AddMaxAge>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			<Stage Name="Stage12" Level="12">
+				<DisplayName>不朽仙气</DisplayName>
+				<Desc>长生不老</Desc>
+				<Value>5</Value>
+				<Necks>
+					<Neck Location="1" Kind="God">
+						<DisplayName>不朽仙气</DisplayName>
+						<Desc>长生不老</Desc>
+						<AddMaxAge>99999</AddMaxAge>
+						<AddLingMax>500000</AddLingMax>
+						<AddModifier>xian_asd_Gong_jiu</AddModifier>
+						<ThunderValue>50000</ThunderValue>
+					</Neck>
+				</Necks>
+			</Stage>
+		</Stages>
+	</Gong>
+</List></Gongs>

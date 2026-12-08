@@ -1,0 +1,29 @@
+<ThingDefs><List>
+	<ThingDef Type="Item" Name="xian_asd_dan_chengxiandan" Parent="DanBase">
+		<ThingName>成仙丹</ThingName>
+		<TexPath>Spr\Object\xian_asd_item_5.png</TexPath>
+		<Desc>满修为，加分神。</Desc>	
+		<Rate>15</Rate>
+		<Beauty>25</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>Smooth1</li>
+				<li>Hard1</li>
+				<li>Light1</li>
+			</PhysicalLables>
+			<Elixir>
+				<Modifier>xian_asd_modifier_chengxiandan</Modifier>
+				<GodSoulCount>1</GodSoulCount>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>60</WorkToMake>
+				<CostItems>
+					<Item name = "Item_Fruit" count = "5"/>
+					<Item name = "Item_Mint" count = "5"/>
+					<Item name = "Item_MagicHerb" count = "5"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+	</ThingDef>
+</List></ThingDefs>

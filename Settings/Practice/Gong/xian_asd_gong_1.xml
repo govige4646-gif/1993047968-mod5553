@@ -1,0 +1,289 @@
+<Gongs><List>
+	<Gong Name="xian_asd_qiankunjiefa">
+		<DisplayName>天地无极，乾坤借法</DisplayName>
+		<Desc>借天地之力,杀老虎用妖丹突破</Desc>
+		<SelectDesc></SelectDesc>
+		<FiveBaseNeed>7, 7, 7, 7, 7</FiveBaseNeed>
+		<SkillSetName></SkillSetName>
+		<ElementKind>None</ElementKind>
+		<GongKind>Dao</GongKind>
+		<Hide>1</Hide>  <!-- 1所有人2本门3妖兽-->  
+		<Skill> <!--chumo jiangdao guanding ciqi kaiguang cuiti bihu-->
+			<li>chumo</li>
+			<li>bihu</li>
+		</Skill>
+		<Magic>
+			
+		</Magic>
+		
+		<Stages>
+			<Stage Name="Stage3" Level="3">
+				<DisplayName>筑基</DisplayName>
+				<Desc></Desc>
+				<Value>50000</Value>
+				<Necks>
+					<Neck Location="0.5" Kind="Chance">
+						<DisplayName>筑基</DisplayName>
+						<Desc></Desc>
+						<CostTime>50</CostTime>
+						<SuccessChange>0.1</SuccessChange>
+						<ResourceCost>
+							<Resource kind="Stage" value="50000"/>
+						</ResourceCost>
+						<ItemCost>
+							<Item name="xian_asd_id_yaodan"/>
+						</ItemCost>
+						<Damages>
+							<li PartKind="Meridian" Name="ElixirFieldShock" Rate="0.5"/>
+							<li PartKind="Organ" Name="VisceralRupture" Rate="0.5"/>
+						</Damages>
+						<Esoterocas>
+							
+						</Esoterocas>
+						<AddLingMax>1000</AddLingMax>
+						<AddMaxAge>10</AddMaxAge>
+						<AddModifier>xian_asd_modifier_qkjf</AddModifier>
+					</Neck>
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>炼气</DisplayName>
+						<Desc></Desc>
+						<CostTime>50</CostTime>
+						<SuccessChange>0.1</SuccessChange>
+						<ItemCost>
+							<Item name="xian_asd_id_yaodan"/>
+						</ItemCost>
+						<Damages>
+							<li PartKind="Meridian" Name="ElixirFieldShock" Rate="0.5"/>
+							<li PartKind="Organ" Name="VisceralRupture" Rate="0.5"/>
+						</Damages>
+						<AddLingMax>10000</AddLingMax>
+						<AddMaxAge>100</AddMaxAge>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			<Stage Name="Stage6" Level="6">
+				<DisplayName>结丹</DisplayName>
+				<Desc></Desc>
+				<Value>500000000</Value>
+				<Necks>
+					<Neck Location="0.1" Kind="Chance">
+						<DisplayName>精</DisplayName>
+						<Desc></Desc>
+						<CostTime>50</CostTime>
+						<SuccessChange>0.1</SuccessChange>
+						<ItemCost>
+							<Item name="xian_asd_id_yaodan"/>
+						</ItemCost>
+						<Damages>
+							<li PartKind="Meridian" Name="ElixirFieldShock" Rate="0.5"/>
+							<li PartKind="Organ" Name="VisceralRupture" Rate="0.5"/>
+						</Damages>
+						<AddLingAbsorbSpeed>1000</AddLingAbsorbSpeed>
+						<AddLingMax>1000000</AddLingMax>
+						<AddMaxAge>200</AddMaxAge>
+					</Neck>
+					<Neck Location="0.2" Kind="Chance">
+						<DisplayName>气</DisplayName>
+						<Desc></Desc>
+						<CostTime>50</CostTime>
+						<SuccessChange>0.1</SuccessChange>
+						<ItemCost>
+							<Item name="xian_asd_id_yaodan"/>
+						</ItemCost>
+						<Damages>
+							<li PartKind="Meridian" Name="ElixirFieldShock" Rate="0.5"/>
+							<li PartKind="Organ" Name="VisceralRupture" Rate="0.5"/>
+						</Damages>
+						<AddLingAbsorbSpeed>1000</AddLingAbsorbSpeed>
+						<AddLingMax>1000000</AddLingMax>
+						<AddMaxAge>300</AddMaxAge>
+					</Neck>
+					<Neck Location="0.5" Kind="Chance">
+						<DisplayName>神</DisplayName>
+						<Desc></Desc>
+						<CostTime>50</CostTime>
+						<SuccessChange>0.1</SuccessChange>
+						<ItemCost>
+							<Item name="xian_asd_id_yaodan"/>
+						</ItemCost>
+						<Damages>
+							<li PartKind="Meridian" Name="ElixirFieldShock" Rate="0.5"/>
+							<li PartKind="Organ" Name="VisceralRupture" Rate="0.5"/>
+						</Damages>
+						<AddLingAbsorbSpeed>1000</AddLingAbsorbSpeed>
+						<AddLingMax>1000000</AddLingMax>
+						<AddMaxAge>400</AddMaxAge>
+					</Neck>
+					<Neck Location="1" Kind="Gold">
+						<DisplayName>金丹</DisplayName>
+						<Desc></Desc>
+						<AddLingAbsorbSpeed>1000</AddLingAbsorbSpeed>
+						<AddLingMax>5000000</AddLingMax>
+						<AddMaxAge>500</AddMaxAge>
+					</Neck>
+				</Necks>
+			</Stage>
+
+			<Stage Name="Stage12" Level="12">
+				<DisplayName>散仙</DisplayName>
+				<Desc>散仙</Desc>
+				<Value>500000000</Value>
+				<Necks>
+					<Neck Location="1" Kind="God">
+						<DisplayName>散仙</DisplayName>
+						<Desc>散仙</Desc>
+						<AddMaxAge>999999</AddMaxAge>
+						<AddLingMax>5000000000</AddLingMax>
+						<ThunderValue>5000</ThunderValue>
+					</Neck>
+				</Necks>
+			</Stage>
+		</Stages>
+	</Gong>
+	<Gong Name="xian_asd_Body_Gong_55">  
+		<DisplayName>古神诀</DisplayName>
+		<Desc>古道。</Desc>
+		<SelectDesc>踏上古道意味着与精气神三者彻底合一，与灵气绝缘，无法使用任何玄妙之物，从此行走天地只凭肉身，确定要走上这条路么？</SelectDesc>
+		<FiveBaseNeed>-1,-1,-1,-1,-1</FiveBaseNeed>
+		<ElementKind>None</ElementKind>
+		<GongKind>Body</GongKind>
+		<Hide>2</Hide>
+		<SuperParts>
+			<li>SuperPart_asd_Atk_55</li>
+			<li>SuperPart_asd_55</li>
+			<li>SuperPart_asd_Def_55</li>
+			<li>SuperPart_Gong_1_1</li>
+			<li>SuperPart_Gong_1_1_1</li>
+			<li>SuperPart_Gong_2_4</li>
+			<li>SuperPart_Gong_2_4_1</li>
+		</SuperParts>
+		<QuenchingMethods>
+			<li>BPQuenchingMethods_1</li>
+			<li>BPQuenchingMethods_ReQuenching</li>
+			<li>xian_asd_BPQuenchingMethods_1</li>
+			<li>SYS_DamageMethod</li>
+			<li>SYS_RebuildMethod</li>
+		</QuenchingMethods>
+		<Magic>
+			<li>Magic_Body_Banyunqixue</li>
+			<li>xian_asd_shengzhang</li>
+			<li>xian_asd_linghunbumie</li>
+			<li>xian_asd_si</li>
+			<li>xian_asd_qianghua</li>
+			<li>xian_asd_tianqi</li>
+			<li>xian_asd_kuangwu</li>
+			<li>xian_asd_hhcss</li>
+			<li>xian_asd_lansexingyunjinghua</li>
+			<li>xian_asd_lansexingyundingshen</li>
+			<li>xian_asd_zaohuadongwu</li>
+			<li>xian_asd_SeachSoul</li>
+			<li>RobBodyHigh</li>
+			<li>xian_asd_Magic_Body_JingXi</li>
+			<li>xian_asd_Magic_Body_gushenti</li>
+			<li>xian_asd_Magic_YuanLing</li>
+			<li>xian_asd_YouTongLing_Item</li>
+			<li>xian_asd_LingTongLing_Building</li>
+			<li>xian_asd_ZaoHuaSuTi</li>
+			<li>xian_asd_DianHua</li>
+			<li>xian_asd_Magic_Angry</li>
+			<li>xian_asd_Magic_Happy</li>
+			<li>xian_asd_Magic_Miss</li>
+			<li>xian_asd_Magic_Afraid</li>
+			<li>xian_asd_Magic_Worry</li>
+			<li>xian_asd_jing_Plant</li>
+			<li>xian_asd_Magic_Body_gushentuna</li>
+		</Magic>
+		<Stages>
+			<Stage Name="Stage1" Level="3">
+				<DisplayName>淬体期</DisplayName>
+				<Desc></Desc>
+				<Value>50</Value>
+				<Necks>
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>血肉新生</DisplayName>
+						<Desc></Desc>
+						<CostTime>1</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Gong_Body_1</AddModifier>
+
+						<QuenchingMethods>
+							<li>BPQuenchingMethods_1_1</li>
+						</QuenchingMethods>
+
+						<SuperParts>
+							<li>SuperPart_Gong_1_2</li>
+							<li>SuperPart_Gong_1_9</li>
+						</SuperParts>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			<Stage Name="Stage2" Level="6">
+				<DisplayName>洗髓期</DisplayName>
+				<Desc></Desc>
+				<Value>50</Value>
+				<Necks>
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>洗髓换骨</DisplayName>
+						<Desc></Desc>
+						<CostTime>1</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Gong_Body_2</AddModifier>
+
+						<QuenchingMethods>
+							<li>BPQuenchingMethods_3</li>
+						</QuenchingMethods>
+
+						<SuperParts>
+							<li>SuperPart_Gong_1_3</li>
+							<li>SuperPart_Gong_1_10</li>
+							<li>SuperPart_Gong_1_11</li>
+							<li>SuperPart_Gong_1_11_1</li>
+						</SuperParts>
+					</Neck>
+				</Necks>
+			</Stage>				
+		
+			<Stage Name="Stage3" Level="9">
+				<DisplayName>脱胎期</DisplayName>
+				<Desc></Desc>
+				<Value>50</Value>
+				<Necks>
+					<Neck Location="1" Kind="Chance">
+						<DisplayName>内外合一</DisplayName>
+						<Desc></Desc>
+						<CostTime>1</CostTime>
+						<SuccessChange>1</SuccessChange>
+						<AddModifier>Gong_Body_3</AddModifier>
+
+						<QuenchingMethods>
+							<li>BPQuenchingMethods_6</li>
+						</QuenchingMethods>
+
+						<SuperParts>
+							<li>SuperPart_Gong_1_4</li>
+							<li>SuperPart_Gong_1_5</li>
+							<li>SuperPart_Gong_1_6</li>
+							<li>SuperPart_Gong_1_7</li>
+							<li>SuperPart_Gong_1_8</li>
+						</SuperParts>
+					</Neck>
+				</Necks>
+			</Stage>
+			
+			<Stage Name="Stage4" Level="12">
+				<DisplayName>混元期</DisplayName>
+				<Desc></Desc>
+				<Value>50</Value>
+				<Necks>
+					<Neck Location="1" Kind="God">
+						<DisplayName>天刑</DisplayName>
+						<Desc></Desc>
+						<ThunderValue>520000</ThunderValue>
+					</Neck>
+				</Necks>
+			</Stage>
+		</Stages>
+	</Gong>
+</List></Gongs>

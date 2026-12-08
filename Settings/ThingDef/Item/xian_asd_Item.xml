@@ -1,0 +1,530 @@
+﻿<ThingDefs><List>
+	<ThingDef Type="Item" Name="xian_Item_hualian" Parent="DrugBase">
+	<ThingName>十二品花莲</ThingName>
+	<Desc>佩戴心境。</Desc>
+	<MaxStack>5</MaxStack>
+	<Beauty>15</Beauty>
+	<Rate>12</Rate>
+	<ElementKind>Shui</ElementKind>
+	<TexPath>res\Sprs\object\object_wucailian01</TexPath>
+	<Desc></Desc>
+	<Flammability>
+		<Flammability>-1</Flammability>
+		<FlameSpawnThingDef></FlameSpawnThingDef>
+		<FlameSpawnChance>0</FlameSpawnChance>
+	</Flammability>
+	<Item>
+		<FabaoSuffix>莲</FabaoSuffix>
+		<NotFengshuiItem>0</NotFengshuiItem>
+		<PhysicalLables>
+			<li>Sharp</li>
+		</PhysicalLables>
+		<Food>
+			<EatDirectable>1</EatDirectable>
+			<Nutrition>100</Nutrition>
+			<Water>100</Water>
+			<FunAddion>100</FunAddion>
+			<PracticeNutrition>9999</PracticeNutrition>
+		</Food>
+		<Elixir>
+			<Modifier>Dan_IncreaseLife6</Modifier>
+			<Fesistance>0.99</Fesistance>
+			<ZhuJi>25000</ZhuJi>
+			<TreeExp>10000000</TreeExp>
+			<!-- <Script></Script> -->
+		</Elixir>
+		<Drug>
+			<Value>1000</Value>
+			<Duration>1</Duration>
+			<Parts>
+				<li>Organ</li>
+				<li>Flesh</li>
+				<li>Virtual</li>
+				<li>Any</li>
+				<li>Bone</li>
+				<li>Meridian</li>
+			</Parts>
+		</Drug>
+		<BeMaterial>
+			<FlammabilityWhenBeMain>0</FlammabilityWhenBeMain>
+			<BeautyWhenBeMain>8</BeautyWhenBeMain>
+			<ElementPowerWhenBeMain>10</ElementPowerWhenBeMain>
+			<LingNumberRate>0.8</LingNumberRate>
+		</BeMaterial>
+		<Equip>
+			<Modifier>xian_asd_xinjing</Modifier>
+		</Equip>
+	</Item>
+	<Ling>
+		<AddionLing>75</AddionLing>
+		<AddionRadius>2</AddionRadius>
+		<AddionFailing>0.9</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0.8</Attenuation>
+		<Absorption>0.1</Absorption>
+		<Accommodate>40</Accommodate>
+	</Ling>
+	<Element>
+		<Kind>Shui</Kind>
+	</Element>
+	<Heat>
+		<Value>-1000</Value>
+		<Radius>5</Radius>
+		<RoomValue>-9000</RoomValue>
+		<Failing>0.9</Failing>
+		<FailRadius>3</FailRadius>
+	</Heat>
+    <StoryBnts>
+        <li Name="重炼法宝" Desc="选择目标" Appoint="3" Script="world:EnterUILuaMode('xianasdhualiancailiao',bind)" Cost="1" Icon="res/Sprs/ui/icon_hand"/>
+    </StoryBnts>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="xian_Item_LingWater" Parent="DrugBase">
+	<ThingName>仙·灵初露</ThingName>
+	<TexPath>res\Sprs\object\object_dimulingye02</TexPath>
+	<TexScale>1</TexScale>	
+	<Desc>灵根之上的一滴富含生气的露水。服用后可以补充大量精元，并短时间内大幅提高身体恢复速度。</Desc>
+	<Tags>
+		<Tag Name="Tame" Level="50"/>
+		<Tag Name="TameLing" Level="1"/>
+	</Tags>
+	<MaxStack>9999</MaxStack>
+	<ElementKind>Chaos</ElementKind>
+	<Item>
+		<FabaoSuffix>液,水,雾,烟,霭</FabaoSuffix>
+		<PhysicalLables>
+			<li>GreatThing_Ling</li>
+			<li>xian_asd_xysw</li>
+		</PhysicalLables>
+		<Drug>
+			<Value>1000</Value>
+			<Duration>0.04</Duration>
+			<Parts>
+				<li>Organ</li>
+				<li>Flesh</li>
+				<li>Virtual</li>
+				<li>Any</li>
+				<li>Bone</li>
+				<li>Meridian</li>
+			</Parts>
+		</Drug>
+		<BeMaterial>
+			<CostMultiplier>1</CostMultiplier>
+		</BeMaterial>
+		<Elixir>
+			<RecoveryLable>
+				<li>Dfood</li>
+				<li>None</li>
+				<li>OldScar</li>
+				<li>Jin</li>
+				<li>Mu</li>
+				<li>Shui</li>
+				<li>Huo</li>
+				<li>Tu</li>
+				<li>Ling</li>
+				<li>Poison</li>
+				<li>Soul</li>
+				<li>_MagicDamageBegin</li>
+				<li>_MagicDamageEnd</li>
+				<li>Special</li>
+			</RecoveryLable>
+			<RecoveryValue>1000</RecoveryValue>
+			<RecoveryDuration>0.04</RecoveryDuration>
+		</Elixir>
+		<Food>
+			<EatDirectable>1</EatDirectable>
+			<Nutrition>100</Nutrition>
+			<Water>100</Water>
+			<FunAddion>100</FunAddion>
+			<PracticeNutrition>9999</PracticeNutrition>
+		</Food>
+		<DevourDatas>
+			<li Name="Item_BodyPractice_TaiXu" Count="5000" Rate="1"/>
+			<li Name="Item_BodyPractice_XuanTian" Count="5000" Rate="1"/>
+			<li Name="Item_BodyPractice_JieMie" Count="5000" Rate="1"/>
+            <li Name="Item_BodyPractice_JiuYang" Count="5000" Rate="1"/>
+			<li Name="Item_BodyPractice_XuanYue" Count="5000" Rate="1"/>
+            <li Name="Item_BodyPractice_TaiYang" Count="5000" Rate="1"/>
+			<li Name="Item_BodyPractice_TaiYin" Count="5000" Rate="1"/>
+			<li Name="Item_BodyPractice_EXJin" Count="5000" Rate="1"/>
+            <li Name="Item_BodyPractice_EXMu" Count="5000" Rate="1"/>
+			<li Name="Item_BodyPractice_EXShui" Count="5000" Rate="1"/>
+            <li Name="Item_BodyPractice_EXHuo" Count="5000" Rate="1"/>
+			<li Name="Item_BodyPractice_EXTu" Count="5000" Rate="1"/>
+			<li Name="Item_BodyPractice_Jin" Count="5000" Rate="1"/>
+            <li Name="Item_BodyPractice_Mu" Count="5000" Rate="1"/>
+			<li Name="Item_BodyPractice_Shui" Count="5000" Rate="1"/>
+            <li Name="Item_BodyPractice_Huo" Count="5000" Rate="1"/>
+			<li Name="Item_BodyPractice_Tu" Count="5000" Rate="1"/>
+			<li Name="Item_BodyPractice_FengShuiLing" Count="5000" Rate="1"/>
+            <li Name="Item_BodyPractice_FengShuiSha" Count="5000" Rate="1"/>
+			<li Name="Item_BodyPractice_Chun" Count="5000" Rate="1"/>
+            <li Name="Item_BodyPractice_Xia" Count="5000" Rate="1"/>
+			<li Name="Item_BodyPractice_Qiu" Count="5000" Rate="1"/>
+			<li Name="Item_BodyPractice_Dong" Count="5000" Rate="1"/>
+            <li Name="Item_BodyPractice_YongYe" Count="5000" Rate="1"/>
+			<li Name="Item_BodyPractice_JiaoLongYuanJing" Count="5000" Rate="1"/>
+            <li Name="Item_BodyPractice_XiongFengYuanJing" Count="5000" Rate="1"/>
+			<li Name="Item_BodyPractice_ZhuLongYuanJing" Count="5000" Rate="1"/>
+			<li Name="Item_BodyPractice_GuShouJingXue" Count="5000" Rate="1"/>
+            <li Name="Item_BodyPractice_GuShouGuFen" Count="5000" Rate="1"/>
+			<li Name="Item_BodyPractice_DaYaoYuanJing" Count="5000" Rate="1"/>
+            <li Name="Item_BodyPractice_ShengMingLv1" Count="5000" Rate="1"/>
+			<li Name="Item_BodyPractice_ShengMingLv2" Count="5000" Rate="1"/>
+			<li Name="Item_BodyPractice_ShengMingLv3" Count="5000" Rate="1"/>
+            <li Name="Item_BodyPractice_SiWang" Count="5000" Rate="1"/>
+			<li Name="Item_BodyPractice_WuHui" Count="5000" Rate="1"/>
+            <li Name="Item_BodyPractice_WuXing" Count="5000" Rate="1"/>
+			<li Name="Item_BodyPractice_XianDaoJingHua" Count="5000" Rate="1"/>
+			<li Name="Item_BodyPractice_XianSui" Count="5000" Rate="1"/>
+            <li Name="Item_BodyPractice_ShenSui" Count="5000" Rate="1"/>
+			<li Name="Item_BodyPractice_BaBao" Count="5000" Rate="1"/>
+            <li Name="Item_BodyPractice_WanDao" Count="5000" Rate="1"/>
+			<li Name="Item_BodyPractice_QiQing" Count="5000" Rate="1"/>
+			<li Name="Item_BodyPractice_ZhouTian" Count="5000" Rate="1"/>
+            <li Name="Item_BodyPractice_XuanYang" Count="5000" Rate="1"/>
+			<li Name="Item_BodyPractice_Jian" Count="5000" Rate="1"/>
+            <li Name="Item_BodyPractice_LingYu" Count="5000" Rate="1"/>
+			<li Name="Item_BodyPractice_WanGu" Count="5000" Rate="1"/>
+			<li Name="Item_BodyPractice_XuanCi" Count="5000" Rate="1"/>
+            <li Name="Item_BodyPractice_QiSha" Count="5000" Rate="1"/>
+			<li Name="Item_BodyPractice_XuanYin" Count="5000" Rate="1"/>
+		</DevourDatas>
+	</Item>
+	<Element>
+		<Kind>Chaos</Kind>
+	</Element>
+    <StoryBnts>
+        <li Name="重炼法宝" Desc="选择目标" Appoint="3" Script="world:EnterUILuaMode('xianasdhuiyincailiao',bind)" Cost="1" Icon="res/Sprs/ui/icon_hand"/>
+    </StoryBnts>
+	</ThingDef>
+	
+
+	<ThingDef Type="Item" Name="xian_FengShuiItem_Ping1" Parent="FengShuiItemBase">
+		<ThingName>仙·汇阴石</ThingName>
+		<Desc>十分灵异，万里晴空</Desc>
+		<TexPath>Spr\Object\zhengwu\xian_asd_zhengwu1.png</TexPath>
+		<TexScale>1</TexScale>
+		<KeepModelColor>1</KeepModelColor>
+		<Rate>12</Rate>
+		<Beauty>150</Beauty>
+		<ElementKind>Chaos</ElementKind>
+		<BindWeather>SunnyDay</BindWeather>
+		<Item Lable="TreasureFabao">
+			<FuelMultiplier>1</FuelMultiplier>
+			<FabaoSuffix>汇阴</FabaoSuffix>
+			<PhysicalLables>
+				<li>Light1</li>
+				<li>Hard2</li>
+				<li>Smooth2</li>
+			</PhysicalLables>
+			<Fengshui>
+				<AddV>5000</AddV>
+				<ElementKind>None</ElementKind>
+				<ElementPower>0</ElementPower>
+				<RoomKind>None</RoomKind>
+				<RoomLevel>0</RoomLevel>
+				<Localtion>None</Localtion>
+				<Specials>
+					<li>20000</li>
+				</Specials>
+				<Modifiers>
+					<li>xian_SP_FSZhenWu_4</li>
+				</Modifiers>
+			</Fengshui>	
+			<NotRandom>1</NotRandom>
+			<Equip>
+				<!-- <Modifier>xian_SP_FSZhenWu_4</Modifier> -->
+			</Equip>		
+		</Item>
+		<Ling>
+			<AddionLing>100000</AddionLing>
+			<AddionRadius>1</AddionRadius>
+			<AddionFailing>0</AddionFailing>
+			<AddionFailRadius>0</AddionFailRadius>
+			
+			<Attenuation>100</Attenuation>
+			<Absorption>0</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+		<Light>
+			<Value>10</Value>    发光强度
+			<Failing>0</Failing>
+			<FailRadius>2</FailRadius>
+			<Radius>5</Radius>
+			<Color>EE0000</Color>   光颜色
+		</Light>
+        <StoryBnts>
+            <li Name="重炼法宝" Desc="选择目标" Appoint="3" Script="world:EnterUILuaMode('xianasdhuiyincailiao',bind)" Cost="1" Icon="res/Sprs/ui/icon_hand"/>
+        </StoryBnts>
+	</ThingDef>
+    
+	<ThingDef Type="Item" Name="xian_FengShuiItem_chahu" Parent="FengShuiItemBase">
+		<ThingName>仙·茶壶</ThingName>
+		<Desc>十分灵异，释放煞气，不要契合生命流逝加速</Desc>
+		<TexPath>Spr\Object\zhengwu\xian_asd_zhengwu2.png</TexPath>
+		<TexScale>1</TexScale>
+		<KeepModelColor>1</KeepModelColor>
+		<Rate>12</Rate>
+		<Beauty>150</Beauty>
+		<ElementKind>Huo</ElementKind>
+		<BindWeather>Overcast</BindWeather>
+		<NotRandom>1</NotRandom>
+		<Item Lable="Other">
+			<FuelMultiplier>1</FuelMultiplier>
+			<FabaoSuffix>茶壶</FabaoSuffix>
+			<PhysicalLables>
+				<li>Light1</li>
+				<li>Hard2</li>
+				<li>Smooth2</li>
+			</PhysicalLables>
+			<Fengshui>
+				<AddV>-500</AddV>
+				<ElementKind>None</ElementKind>
+				<ElementPower>0</ElementPower>
+				<RoomKind>None</RoomKind>
+				<RoomLevel>0</RoomLevel>
+				<Localtion>None</Localtion>
+				<Specials>
+					<li>20000</li>
+				</Specials>
+				<Modifiers>
+					<li>xian_fengshui_chahu</li>
+				</Modifiers>
+			</Fengshui>			
+		</Item>
+		<Element>
+			<Kind>Huo</Kind>
+			<Value>12</Value>         
+			<Radius>5</Radius>
+			<Failing>0.5</Failing>
+			<FailRadius>3</FailRadius>
+		</Element>
+		<Heat>
+			<Value>1000</Value>
+			<Radius>5</Radius>
+			<RoomValue>1200</RoomValue>
+			<Failing>0.5</Failing>
+			<FailRadius>3</FailRadius>
+		</Heat>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="xian_asd_MiBao_laoyue" Parent="MiBaoBase">
+	<ThingName>魂珠</ThingName>
+	<TexPath>Spr/Object/xian_asd_peitai.png</TexPath>	
+	<FabaoTexPath>Spr/Object/xian_asd_hunzhu.png</FabaoTexPath>	
+	<Desc>先天灵宝\n[img]Spr\Object\xian_asd_hunzhu.png[/img]</Desc>
+	<ElementKind>None</ElementKind>
+	<Item Kind="Equipment">
+		<PhysicalLables>
+			<li>xian_asd_hz</li>
+		</PhysicalLables>
+		<BeMade>
+			<StuffCategories>
+				<!-- <Stuff name = "LingStone"/> -->
+			</StuffCategories>
+			<CostItems>
+				<Item name = "xian_asd_hds" count = "1"/>
+			</CostItems>
+			<CostStuffCount>10</CostStuffCount>
+		</BeMade> 
+		<Fabao>
+		    <ActiveCondition>
+			    <Condition eventid = "KillCount" des = "携带胚胎击杀1个生灵" needcount = "1" />
+			</ActiveCondition>
+			<SpecialAbility>
+				<Ability Kind="HitCountCostSkill" nParam1="1"  sParam1="xian_asd_DamageSkill" Desc="每1次攻击会对目标敌人发动一次法术仙·烈焰决"/>
+				<Ability Kind="HitCountAddDamage" nParam1="1" sParam1="TheWholeBody" sParam2="FivePoison" Desc="每1次攻击修行者本体，会穿透护盾造成额外伤害。"/>
+				<Ability Kind="HitSameFabaoAndEffect" nParam1="1" nParam2="1" Desc="每攻击同一个法宝1次，可使其失效，持续时间与其品阶有关。"/>
+				<Ability Kind="HitAddRecovery" fParam1="100" Desc="造成伤害的10000%会补充为法宝自身的灵气。"/>
+				<Ability Kind="Sync_AddEquptData" sParam1="LingAbsorbSpeed" fParam2="1000000.0" nParam1="1" Desc="灵气回复速度100000000。"/>
+			</SpecialAbility>
+		</Fabao>
+	</Item>
+	<Element>
+		<Kind>Mu</Kind>
+	</Element>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="xian_asd_MiBao_hushen" Parent="MiBaoBase">
+	<ThingName>护身块</ThingName>
+	<TexPath>Spr/Object/xian_asd_peitai.png</TexPath>	
+	<FabaoTexPath>Spr/Object/xian_asd_hushen.png</FabaoTexPath>	
+	<Desc>护身\n[img]Spr\Object\xian_asd_hushen.png[/img]</Desc>
+	<ElementKind>Mu</ElementKind>
+	<Item Kind="Equipment">
+		<PhysicalLables>
+			<li>GreatThing_Knock</li>
+			<li>GreatThing_Rot</li>
+			<li>GreatThing_Fly</li>
+			<li>GreatThing_Ling_JinLian</li>
+			<li>xian_asd_hs</li>
+		</PhysicalLables>
+		<BeMade>
+			<CostItems>
+			</CostItems>
+		</BeMade> 
+		<Fabao>
+		    <ActiveCondition>
+			    <Condition eventid = "KillCount" des = "携带胚胎击杀1个生灵" needcount = "1" />
+			</ActiveCondition>
+			<SpecialAbility>
+				<Ability Kind="Sync_AddFlag" sParam1="FLAG_ITEM_RESURRECTION" nParam1 = "1" Desc="以破碎为代价，抵挡1次死亡并恢复所有伤害。" />
+				<Ability Kind="CantAttack" Desc="环绕周身不会主动进攻，专注防御。"/>
+			</SpecialAbility>
+		</Fabao>
+	</Item>
+	<Element>
+		<Kind>Mu</Kind>
+	</Element>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="xian_asd_hyd" Parent="DanBase">
+		<ThingName>黄芽丹</ThingName>
+		<TexPath>res\Sprs\object\object_DAdanyao06</TexPath>
+		<Desc>通体深紫的丹丸，服用可提升1000灵气一层修为是神修减5神性。</Desc>	
+		<Rate>12</Rate>
+		<Beauty>12</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Dan">
+			<PhysicalLables>
+				<li>Smooth1</li>
+				<li>Hard1</li>
+				<li>Light1</li>
+			</PhysicalLables>
+			<Elixir>
+				<Modifier>xian_asd_hyd</Modifier>
+			</Elixir>
+			<BeMade>
+				<WorkToMake>60</WorkToMake>
+				<CostItems>
+					<Item name = "xian_Item_LingWater" count = "50"/>
+				</CostItems>
+			</BeMade> 
+		</Item>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="xian_asd_hds" Parent="RockBase">
+	<TexPath>res\Sprs\object\object_lingshi01</TexPath>
+	<ThingName>混沌石</ThingName>	
+	<Desc>混沌灵气高度凝聚而成的固体。</Desc>
+	<Rate>12</Rate>
+	<Beauty>150</Beauty>
+	<NoElementKind>1</NoElementKind>
+	<ElementKind>None</ElementKind>
+	<Item Lable="LingStone">
+		<PhysicalLables>
+			<li>Heavy1</li>
+			<li>Hard1</li>
+		</PhysicalLables>
+		<BeMaterial>
+				<NamePrefix>混沌</NamePrefix>
+				<CostMultiplier>1</CostMultiplier>
+				<WorkSpeedCoefficientWhenBeMain>1.4</WorkSpeedCoefficientWhenBeMain>
+				<ElementPowerWhenBeMain>0</ElementPowerWhenBeMain>
+				<LingNumberRate>1</LingNumberRate>
+				<MaxHitPointsPerNum>20000</MaxHitPointsPerNum>
+				<RateWhenBeMain>12</RateWhenBeMain>
+		</BeMaterial>
+	</Item>
+	<Ling>
+		<AddionLing>0</AddionLing>
+		<AddionRadius>1</AddionRadius>
+		<AddionFailing>1</AddionFailing>
+		<AddionFailRadius>1</AddionFailRadius>
+		
+		<Attenuation>0</Attenuation>
+		<Absorption>0</Absorption>
+		<Accommodate>0</Accommodate>
+
+		<LingNum>100000000</LingNum>
+	</Ling>
+	<Element>
+		<Kind>None</Kind>
+		<Value>0</Value>         
+		<Radius>1</Radius>
+		<Failing>0</Failing>
+		<FailRadius>0</FailRadius>
+	</Element>
+	
+	<Light>
+		<Value>30</Value>
+		<Failing>0.6</Failing>
+		<FailRadius>1</FailRadius>
+		<Radius>2</Radius>
+		<Color>358BA7FF</Color>
+	</Light>
+	<StoryBnts>
+        <li Name="重炼法宝" Desc="选择目标" Appoint="3" Script="world:EnterUILuaMode('xianasdhunduncailiao',bind)" Cost="1" Icon="res/Sprs/ui/icon_hand"/>
+    </StoryBnts>
+	</ThingDef>
+
+	<ThingDef Type="Item" Name="xian_Item_asd_hdsj" Parent="Item_WeaponSword">
+	<ThingName>石剑</ThingName>
+	<MaxStack>1</MaxStack>
+	<Rate>12</Rate>
+	<Beauty>15</Beauty>
+	<BindWeather>LightRain</BindWeather>
+	<TexPath>res\Sprs\object\object_weaponjian01</TexPath>
+	<Desc>混沌石剑\n[img]Spr\img\xian_asd_jian.png[/img]</Desc>
+	<ElementKind>Chaos</ElementKind>
+	<Item Lable="Weapon">
+		<FabaoSuffix>混沌石剑</FabaoSuffix>
+		<PhysicalLables>
+			<li>Sharp</li>
+		</PhysicalLables>	
+		<BeMade>
+			<WorkToMake>60</WorkToMake>
+			<Quality>0</Quality>
+			<ArtDesc></ArtDesc>
+			<StuffCategories>
+			</StuffCategories>
+			<CostStuffCount>1</CostStuffCount>
+			<CostItems>
+				<Item name = "xian_asd_hds" count = "1"/>
+			</CostItems>
+		</BeMade>
+		<NotRandom>1</NotRandom>
+		<Equip>
+			<Damage>5000</Damage>
+			<AttackSpeed>10.0</AttackSpeed>
+			<AttackRange>100.0</AttackRange>
+			<AtkDamage>
+				<li PartKind="Flesh" Name="Cut1" Rate="1.0"/>
+				<li PartKind="Flesh" Name="Cut2" Rate="1.0"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="LJpugong1" HitPoint="11"/>
+				<li Name="LJpugong2" HitPoint="9"/>
+				<li Name="LJpugong3" HitPoint="15"/>
+				<li Name="LJpugong4" HitPoint="9"/>
+			</AtkAnis>
+			<WeaponKind>Sword</WeaponKind>
+			<ModPath>Mod/Prop/Weapon/weapon_jian1</ModPath>
+		</Equip>
+	</Item>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="xian_asd_shanjungongji" Parent="NormalAttackBase">
+	<ThingName>老虎攻击</ThingName>
+	<Rate>6</Rate>		
+	<Item>		
+		<Equip>
+			<Damage>100000</Damage>
+			<AttackSpeed>10</AttackSpeed>
+			<AttackRange>1.5</AttackRange>
+			<AtkDamage>
+				<li PartKind="Organ" Name="VisceralCut" Rate="0.25" DescTags="爪击"/>
+				<li PartKind="Bone" Name="Fracture1" Rate="0.45" DescTags="利齿"/>
+				<li PartKind="Flesh" Name="Cut3" Rate="0.45" DescTags="爪击"/>
+				<li PartKind="Bone" Name="Fracture1" Rate="0.2" DescTags="撞击"/>
+			</AtkDamage>
+			<AtkAnis>
+				<li Name="Atk" HitPoint="19"/>
+				<li Name="Atk2" HitPoint="10"/>
+			</AtkAnis>
+		</Equip>
+	</Item>
+	</ThingDef>
+</List></ThingDefs>

@@ -1,0 +1,57 @@
+<ThingDefs><List>
+	<ThingDef Type="Item" Name="xian_asd_ctzhp" Parent="RockBase">
+	<TexPath>res\Sprs\object\object_lingshi01</TexPath>
+	<ThingName>蓝色星云</ThingName>	
+	<Desc>净化。提升品质美观品阶</Desc>
+	<Rate>12</Rate>
+	<Beauty>150</Beauty>
+	<NoElementKind>1</NoElementKind>
+	<ElementKind>None</ElementKind>
+	<Item Lable="LingStone">
+		<PhysicalLables>
+			<li>Heavy1</li>
+			<li>Hard1</li>
+		</PhysicalLables>
+		<BeMaterial>
+				<NamePrefix>蓝色星云</NamePrefix>
+				<CostMultiplier>1</CostMultiplier>
+				<WorkSpeedCoefficientWhenBeMain>1.4</WorkSpeedCoefficientWhenBeMain>
+				<ElementPowerWhenBeMain>0</ElementPowerWhenBeMain>
+				<LingNumberRate>1</LingNumberRate>
+				<MaxHitPointsPerNum>20000</MaxHitPointsPerNum>
+				<RateWhenBeMain>12</RateWhenBeMain>
+		</BeMaterial>
+	</Item>
+	<Ling>
+		<AddionLing>0</AddionLing>
+		<AddionRadius>0</AddionRadius>
+		<AddionFailing>0</AddionFailing>
+		<AddionFailRadius>0</AddionFailRadius>
+		
+		<Attenuation>0</Attenuation>
+		<Absorption>0</Absorption>
+		<Accommodate>0</Accommodate>
+
+		<LingNum>100000000</LingNum>
+	</Ling>
+	<Element>
+		<Kind>None</Kind>
+		<Value>0</Value>         
+		<Radius>1</Radius>
+		<Failing>0</Failing>
+		<FailRadius>0</FailRadius>
+	</Element>
+	
+	<Light>
+		<Value>30</Value>
+		<Failing>0.6</Failing>
+		<FailRadius>1</FailRadius>
+		<Radius>2</Radius>
+		<Color>358BA7FF</Color>
+	</Light>
+	<StoryBnts>
+		<li Name="净化" Desc="选择目标" Appoint="3" Script="world:EnterUILuaMode('xianasdctzhl',bind)" Cost="1" Icon="res/Sprs/ui/icon_hand"/>
+		<li Name="定身" Desc="定身" Appoint="3" Script="world:EnterUILuaMode('xianasddingshen',bind)" Cost="1" Icon="res/Sprs/ui/icon_hand"/>
+	</StoryBnts>
+	</ThingDef>
+</List></ThingDefs>

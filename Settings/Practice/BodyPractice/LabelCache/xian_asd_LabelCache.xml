@@ -1,0 +1,17 @@
+<BPLabelCacheDefs><List>
+	<Def Name="xian_asd_Cache55">
+		<BaseRate>11</BaseRate>
+		<Labels>
+			<li Label="QuenchingLabel_Lv4_asd_gushen" Lv="1" Weight="1000" BodyPart="Any"/>
+			<li Label="QuenchingLabel_Lv4_asd_gushen" Lv="9" Weight="1000" BodyPart="Any"/>
+			<li Label="QuenchingLabel_Lv4_asd_gushen" Lv="999" Weight="1000" BodyPart="Any"/>
+		</Labels>		
+	</Def>		
+	
+	<Def Name="xian_asd_Cache1">
+		<BaseRate>11</BaseRate>
+		<Labels>
+			<li Label="QuenchingLabel_Lv4_asd_zizhi" Lv="9" Weight="1000" BodyPart="Any"/>
+		</Labels>		
+	</Def>			
+</List></BPLabelCacheDefs>

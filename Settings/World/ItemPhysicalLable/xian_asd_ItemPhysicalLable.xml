@@ -1,0 +1,88 @@
+<PhysicalLables><List>
+	<Lable Name="xian_asd_hz"><!--魂珠-->
+		<Effects>
+			<li Kind="AttackPower" Addp="100"/>
+			<li Kind="LingRecover" Addp="500"/>
+			<li Kind="MaxLing" Addp="5"/>
+			<li Kind="FlySpeed" Addp="5"/>
+			<li Kind="RotSpeed" Addp="5"/>
+			<li Kind="KnockBackResistance" Addv="16"/>
+			<li Kind="KnockBackAddition" Addv="17"/>
+			<li Kind="TailLenght" Addp="5"/>
+			<li Kind="Scale" Addp="1"/>
+			<li Kind="AttackRate" Addv="-0.2"/>
+		</Effects>
+		<Damages>
+			<li PartName="TheWholeBody" Name="xian_asd_ttjq" Rate="1"/>
+		</Damages>
+	</Lable>
+	
+	<Lable Name="xian_asd_hs"><!--护身-->
+		<Effects>
+			<li Kind="AttackPower" Addp="1"/>
+			<li Kind="LingRecover" Addp="5000.0"/>
+			<li Kind="MaxLing" Addp="500.0"/>
+			<li Kind="FlySpeed" Addp="15"/>
+			<li Kind="RotSpeed" Addp="15"/>
+			<li Kind="KnockBackResistance" Addv="17"/>
+			<li Kind="KnockBackAddition" Addv="2"/>
+			<li Kind="TailLenght" Addp="1"/>
+			<li Kind="Scale" Addp="1"/>
+			<li Kind="AttackRate" Addv="1"/>
+		</Effects>
+	</Lable>
+	
+	<Lable Name="xian_asd_xysw">
+		<Effects>
+			<li Kind="AttackPower" Addp="100"/>
+			<li Kind="LingRecover" Addp="500"/>
+			<li Kind="MaxLing" Addp="5"/>
+			<li Kind="FlySpeed" Addp="5"/>
+			<li Kind="RotSpeed" Addp="5"/>
+			<li Kind="KnockBackResistance" Addv="16"/>
+			<li Kind="KnockBackAddition" Addv="17"/>
+			<li Kind="TailLenght" Addp="5"/>
+			<li Kind="Scale" Addp="1"/>
+			<li Kind="AttackRate" Addv="-0.2"/>
+		</Effects>
+		<Damages>
+			<li PartName="TheWholeBody" Name="xian_asd_ttjq" Rate="1"/>
+		</Damages>
+	</Lable>
+	
+	<Lable Name="xian_asd_xld"><!--小铃铛-->
+		<Effects>
+			<li Kind="AttackPower" Addp="10"/>
+			<li Kind="LingRecover" Addp="50"/>
+			<li Kind="MaxLing" Addp="5"/>
+			<li Kind="FlySpeed" Addp="5"/>
+			<li Kind="RotSpeed" Addp="5"/>
+			<li Kind="KnockBackResistance" Addv="6"/>
+			<li Kind="KnockBackAddition" Addv="7"/>
+			<li Kind="TailLenght" Addp="5"/>
+			<li Kind="Scale" Addp="1"/>
+			<li Kind="AttackRate" Addv="-0.2"/>
+		</Effects>
+		<Damages>
+			<li PartName="TheWholeBody" Name="xian_asd_yinbo" Rate="1"/>
+		</Damages>
+	</Lable>
+	
+	<Lable Name="xian_asd_zhanyaojian"><!--斩妖剑-->
+		<Effects>
+			<li Kind="AttackPower" Addp="5"/>
+			<li Kind="LingRecover" Addp="10"/>
+			<li Kind="MaxLing" Addp="50"/>
+			<li Kind="FlySpeed" Addp="15"/>
+			<li Kind="RotSpeed" Addp="15"/>
+			<li Kind="KnockBackResistance" Addv="16"/>
+			<li Kind="KnockBackAddition" Addv="17"/>
+			<li Kind="TailLenght" Addp="15"/>
+			<li Kind="Scale" Addp="15"/>
+			<li Kind="AttackRate" Addv="-0.2"/>
+		</Effects>
+		<Damages>
+			<li PartName="TheWholeBody" Name="xian_asd_ttjq" Rate="1"/>
+		</Damages>
+	</Lable>
+</List></PhysicalLables>

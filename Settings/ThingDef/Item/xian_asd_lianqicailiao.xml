@@ -1,0 +1,290 @@
+<ThingDefs><List>
+<ThingDef Type="Item" Name="xian_asd_Item_Base">
+	<MaxStack>500</MaxStack>
+	<TileID>0</TileID>
+	<TexScale>0.8</TexScale>
+	<SelectAble>1</SelectAble>
+	<VisualAble>1</VisualAble>
+	<TexPath></TexPath>
+	<ThingName></ThingName>
+	<Desc>物品。</Desc>
+	<Rate>3</Rate>
+	<Beauty>3</Beauty>
+	<ElementKind>None</ElementKind>
+	<FilthLeaving></FilthLeaving>
+	<CastShadow>0</CastShadow>
+	<UseHitPoints>0</UseHitPoints>
+	<MaxHitPoints>100</MaxHitPoints>
+	<GrowAble>0</GrowAble>
+	<Flammability>
+		<Flammability>0</Flammability>
+		<FlameSpawnThingDef></FlameSpawnThingDef>
+		<FlameSpawnChance>0</FlameSpawnChance>
+		<BurningPoint>1000</BurningPoint>
+	</Flammability>
+	<ColliderKind>Slow</ColliderKind>
+	<Collider>
+		<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+		<Data>
+		[3]
+		</Data>
+	</Collider>
+	<Item>
+		<NotFengshuiItem>1</NotFengshuiItem>
+		<FabaoSuffix>灵宝</FabaoSuffix>
+		<FuelMultiplier>1</FuelMultiplier>
+		
+		<BeMaterial>
+			<CostMultiplier>1</CostMultiplier>
+			
+			<SharpDamageMultiplier>0</SharpDamageMultiplier>
+			<BluntDamageMultiplier>1</BluntDamageMultiplier>
+			<LingDamageMultiplier>1</LingDamageMultiplier>
+			<AttackSpeedWhenBeMain>0.2</AttackSpeedWhenBeMain>
+			
+			<SharpDefenceMultiplier>1</SharpDefenceMultiplier>
+			<BluntDefenceMultiplier>1</BluntDefenceMultiplier>
+			<LingDefenceMultiplier>1</LingDefenceMultiplier>
+			<ColdInsulationMultiplier>1</ColdInsulationMultiplier>
+			<HeatInsulationMultiplier>1</HeatInsulationMultiplier>
+			
+			<MaxHitPointsPerNum>10</MaxHitPointsPerNum>
+			<LingNumberRate>0.3</LingNumberRate>
+			<FlammabilityWhenBeMain>1</FlammabilityWhenBeMain>
+			<BeautyWhenBeMain>1</BeautyWhenBeMain>
+			
+			<WorktoMakeRate>1</WorktoMakeRate>
+			<WorktoBuildRate>1</WorktoBuildRate>
+		</BeMaterial>
+		 <!-- 
+		<BeMade>
+			<WorkToMake>1</WorkToMake>
+			<Quality>0</Quality>
+			<ArtDesc></ArtDesc>
+			<Condition>
+					<Skills>
+						<Skill name = "sss" level="1"/>
+					</Skills>
+					<Researchs>
+						<Research name = "sss" level="1"/>
+					</Researchs>
+			</Condition>
+			<StuffCategories>
+				<Stuff name = "Metallic"/>
+			</StuffCategories>
+			<CostStuffCount>5</CostStuffCount>
+			<CostItems>
+				<Item name = "wheat" count = "1"/>
+			</CostItems>
+		</BeMade> 
+		<Food>
+			<EatDirectable>0</EatDirectable>
+			<Nutrition>1</Nutrition>
+			<Poisonousness>0</Poisonousness>
+			<FunAddion>1</FunAddion>
+		</Food>
+		-->
+		<Rot>
+			<RotSpeed>0</RotSpeed>
+			<DaysToRotStart>0</DaysToRotStart>
+			<DestroyThing>Item_Garbage</DestroyThing>
+			<TempMin>0</TempMin>
+			<LingMax>0</LingMax>
+		</Rot>
+		<Prices>
+			<TalkType>6</TalkType>
+			<BaseCount>1</BaseCount>
+			<li PriceTag="School">
+				<BuyPrice Value="99999"/>
+				<SalePrice Value="0" />
+			</li>
+			<li PriceTag="Trade">
+				<BuyPrice Value="99999" />
+				<SalePrice Value="0" />
+			</li>
+			<li PriceTag="Auction">
+				<BuyPrice Value="99999" />
+				<SalePrice Value="0" />
+			</li>
+		</Prices>
+		<!-- <UseLua></UseLua> -->
+	</Item>
+	<Ling>
+		<AddionLing>0</AddionLing>
+		<AddionRadius>1</AddionRadius>
+		<AddionFailing>0</AddionFailing>
+		<AddionFailRadius>0</AddionFailRadius>
+		
+		<Attenuation>0.03</Attenuation>
+		<Absorption>0.4</Absorption>
+		<Accommodate>8</Accommodate>
+	</Ling>
+	<Element>
+		<Kind>None</Kind>
+		<Value>2</Value>
+		<Radius>1</Radius>
+		<Failing>1</Failing>
+		<FailRadius>1</FailRadius>
+	</Element>
+	<Light>
+		<Value>5</Value>
+		<Failing>0.5</Failing>
+		<FailRadius>1</FailRadius>
+		<Radius>2</Radius>
+		<Color>#FFFFFF</Color>
+	</Light>
+</ThingDef>
+
+<ThingDef Type="Item" Name="xian_asd_jtxt" Parent="xian_asd_Item_Base">
+	<TexPath>Spr\Object\wuping\xian_asd_wp_jtxt.png</TexPath>
+	<ThingName>九天玄铁</ThingName>
+	<Desc>添加秘宝中后，附加1000阵法效果。</Desc>
+	<Rate>12</Rate>
+	<Beauty>15</Beauty>
+	<ElementKind>Jin</ElementKind>
+	<Color>573B00FF</Color>
+	<Item>
+		<BeMaterial>
+			<NamePrefix>九天</NamePrefix>
+		</BeMaterial>
+	</Item>
+	<Element>
+		<Kind>Jin</Kind>
+		<Value>2</Value>
+		<Radius>1</Radius>
+		<Failing>1</Failing>
+		<FailRadius>1</FailRadius>
+	</Element>
+	<StoryBnts>
+		<li Name="重炼法宝" Desc="选择目标" Appoint="3" Script="world:EnterUILuaMode('xianasdjiutianxuantie',bind)" Cost="1" Icon="res/Sprs/ui/icon_hand"/>
+	</StoryBnts>
+</ThingDef>
+
+<ThingDef Type="Item" Name="xian_asd_lqwp_lanliangjing" Parent="xian_asd_Item_Base">
+	<TexPath>Spr\Object\wuping\xian_asd_wp_lanliangjing.png</TexPath>
+	<ThingName>蓝亮晶</ThingName>
+	<Desc>添加秘宝中后，附加50法宝威力。</Desc>
+	<Rate>12</Rate>
+	<Beauty>15</Beauty>
+	<ElementKind>Jin</ElementKind>
+	<Color>573B00FF</Color>
+	<Item>
+		<NotFengshuiItem>0</NotFengshuiItem>
+		<BeMaterial>
+			<NamePrefix>蓝</NamePrefix>
+		</BeMaterial>
+	</Item>
+	<Element>
+		<Kind>Jin</Kind>
+		<Value>2</Value>
+		<Radius>1</Radius>
+		<Failing>1</Failing>
+		<FailRadius>1</FailRadius>
+	</Element>
+	<StoryBnts>
+		<li Name="重炼法宝" Desc="选择目标" Appoint="3" Script="world:EnterUILuaMode('xianasdlanliangjingcailiao',bind)" Cost="1" Icon="res/Sprs/ui/icon_hand"/>
+	</StoryBnts>
+</ThingDef>
+
+<ThingDef Type="Item" Name="xian_asd_lqwp_fuwen" Parent="Item_SpellPaper">
+	<TexPath>Spr\Object\wuping\xian_asd_wp_fuwen.png</TexPath>
+	<ThingName>护盾符文</ThingName>
+	<Desc>添加秘宝中后，附加50护盾。</Desc>
+	<Rate>15</Rate>
+	<Beauty>15</Beauty>
+	<ElementKind>Mu</ElementKind>
+	<Flammability>
+		<Flammability>-1</Flammability>
+	</Flammability>
+	<Item Lable="SpellPaper" Kind="Practice">
+		<FabaoSuffix>符,咒,禁</FabaoSuffix>
+		<PhysicalLables>
+			<li>Light2</li>
+			<li>Soft1</li>
+		</PhysicalLables>
+		<BeMade>
+			<WorkToMake>100</WorkToMake>
+			<CostItems>
+				<Item name = "Item_Water" count = "1"/>
+				<Item name = "Item_Wood" count = "1"/>
+			</CostItems>
+		</BeMade> 
+		<BeMaterial>
+			<NamePrefix>符</NamePrefix>
+		</BeMaterial>
+	</Item>
+	<Ling>
+		<AddionLing>0</AddionLing>
+		<AddionRadius>1</AddionRadius>
+		<AddionFailing>0</AddionFailing>
+		<AddionFailRadius>0</AddionFailRadius>
+		
+		<Attenuation>0.03</Attenuation>
+		<Absorption>0.4</Absorption>
+		<Accommodate>8</Accommodate>
+	</Ling>
+	<Element>
+		<Kind>Mu</Kind>
+		<Value>2</Value>
+		<Radius>1</Radius>
+		<Failing>1</Failing>
+		<FailRadius>1</FailRadius>
+	</Element>
+	<StoryBnts>
+		<li Name="重炼法宝" Desc="选择目标" Appoint="3" Script="world:EnterUILuaMode('xianasdhudunfuwencailiao',bind)" Cost="1" Icon="res/Sprs/ui/icon_hand"/>
+	</StoryBnts>
+</ThingDef>
+
+<ThingDef Type="Item" Name="xian_asd_item_ljs" Parent="xian_asd_Item_Base">
+	<TexPath>Spr\Object\wuping\xian_asd_item_ljs.png</TexPath>
+	<ThingName>蓝晶石</ThingName>
+	<Desc>添加秘宝中后，附加60法宝威力。</Desc>
+	<Rate>15</Rate>
+	<Beauty>15</Beauty>
+	<ElementKind>Tu</ElementKind>
+	<Color>573B00FF</Color>
+	<Item>
+		<NotFengshuiItem>0</NotFengshuiItem>
+		<BeMaterial>
+			<NamePrefix>石</NamePrefix>
+		</BeMaterial>
+	</Item>
+	<Element>
+		<Kind>Tu</Kind>
+		<Value>2</Value>
+		<Radius>1</Radius>
+		<Failing>1</Failing>
+		<FailRadius>1</FailRadius>
+	</Element>
+	<StoryBnts>
+		<li Name="重炼法宝" Desc="选择目标" Appoint="3" Script="world:EnterUILuaMode('xianasdlanjingshicailiao',bind)" Cost="1" Icon="res/Sprs/ui/icon_hand"/>
+	</StoryBnts>
+</ThingDef>
+
+<ThingDef Type="Item" Name="xian_asd_item_hulu" Parent="xian_asd_Item_Base">
+	<TexPath>Spr\Object\wuping\xian_asd_item_hulu.png</TexPath>
+	<ThingName>神奇的葫芦</ThingName>
+	<Desc>添加秘宝中后，附加神奇效果。</Desc>
+	<Rate>15</Rate>
+	<Beauty>15</Beauty>
+	<ElementKind>Chaos</ElementKind>
+	<Color>573B00FF</Color>
+	<Item>
+		<NotFengshuiItem>0</NotFengshuiItem>
+		<FabaoSuffix>葫芦</FabaoSuffix>
+		<BeMaterial>
+			<NamePrefix>葫芦</NamePrefix>
+		</BeMaterial>
+	</Item>
+	<Element>
+		<Kind>Chaos</Kind>
+		<Value>2</Value>
+		<Radius>1</Radius>
+		<Failing>1</Failing>
+		<FailRadius>1</FailRadius>
+	</Element>
+	<StoryBnts>
+		<li Name="重炼法宝" Desc="选择目标" Appoint="3" Script="world:EnterUILuaMode('xianasdhulucailiao',bind)" Cost="1" Icon="res/Sprs/ui/icon_hand"/>
+	</StoryBnts>
+</ThingDef>
+</List></ThingDefs>

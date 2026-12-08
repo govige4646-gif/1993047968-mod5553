@@ -1,0 +1,34 @@
+<FabaoFormulas><List>
+
+	<Fabao Name="xian_asd_MiBao_laoyue">
+		<Normal>0</Normal>
+		<ItemName>xian_asd_MiBao_laoyue</ItemName>
+		<Level>20</Level>
+		<SuccessRate>-1</SuccessRate>
+		<Count>1</Count>
+	</Fabao>
+	
+	<Fabao Name="xian_asd_MiBao_hushen">
+		<Normal>0</Normal>
+		<ItemName>xian_asd_MiBao_hushen</ItemName>
+		<Level>20</Level>
+		<SuccessRate>-1</SuccessRate>
+		<Count>1</Count>
+	</Fabao>
+	
+	<Fabao Name="xian_asd_MiBao_xiaolingdang">
+		<Normal>0</Normal>
+		<ItemName>xian_asd_MiBao_xiaolingdang</ItemName>
+		<Level>20</Level>
+		<SuccessRate>-1</SuccessRate>
+		<Count>1</Count>
+	</Fabao>
+	
+	<Fabao Name="xian_asd_MiBao_zhanyaojian">
+		<Normal>0</Normal>
+		<ItemName>xian_asd_MiBao_zhanyaojian</ItemName>
+		<Level>17</Level>
+		<SuccessRate>-1</SuccessRate>
+		<Count>1</Count>
+	</Fabao>
+</List></FabaoFormulas>

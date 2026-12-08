@@ -1,0 +1,345 @@
+<ModifierDefs><List>
+	<Modifier Name="xian_asd_lianchenghunjing" Type="Normal">
+		<DisplayName>魂经</DisplayName>
+		<MaxStack>0</MaxStack>
+		<Desc>魂经</Desc>
+		<Duration>-1</Duration>
+		<Display>0</Display>
+		<BaseFive>10,10,10,10,10</BaseFive>
+		<Skills>
+			<li Name="SocialContact" LevelOver="50"/>
+			<li Name="Fabao" LevelOver="50"/>
+			<li Name="Fight" LevelOver="50"/>
+			<li Name="FightSkill" LevelOver="50"/>
+			<li Name="Medicine" LevelOver="50"/>
+			<li Name="Barrier" LevelOver="50"/>
+			<li Name="Manual" LevelOver="50"/>
+			<li Name="Zhen" LevelOver="50"/>
+			<li Name="Qi" LevelOver="50"/>
+			<li Name="Cooking" LevelOver="50"/>
+			<li Name="Art" LevelOver="50"/>
+			<li Name="SocialContact" Level="50"/>
+			<li Name="Fabao" Level="50"/>
+			<li Name="Fight" Level="50"/>
+			<li Name="FightSkill" Level="50"/>
+			<li Name="Medicine" Level="50"/>
+			<li Name="Barrier" Level="50"/>
+			<li Name="Manual" Level="50"/>
+			<li Name="Zhen" Level="50"/>
+			<li Name="Qi" Level="50"/>
+			<li Name="Cooking" Level="50"/>
+			<li Name="Art" Level="50"/>
+		</Skills>
+		<Properties>
+			<li Name="NpcFight_SneakValue" AddV="5000"/>
+			<li Name="MindStateBaseValue" AddV="500"/>
+			<li Name="BaseEmotionAddV" AddV="100"/>
+			<li Name="NpcFight_ZhenKeyPointNum" AddV="10000"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="10000"/>
+			<li Name="ComfyTMin" AddV="-9999"/>
+			<li Name="ComfyTMax" AddV="9999"/>
+			<li Name="PainTolerance" AddP="100"/>
+			<li Name="MagicDamageRecoveryPowerAddV" AddV="1"/>
+			<li Name="RecoveryPower" AddV="1"/>
+			<li Name="NutritionConsumeConstant" AddP="10"/>
+			<li Name="NutritionWaterAutoRecover" AddV="50"/>
+			<li Name="WaterConsumeConstant" AddV="-100"/>
+			<li Name="HappyConsumeConstant" AddV="-100"/>
+			<li Name="SpeedOfMindStateCoefficient" AddP="-1"/>
+			<li Name="ExperienceFindSpeedAddV" AddV="10000"/>
+			<li Name="SocialContactBaseSuccess" AddP="100"/>
+			<li Name="FabaoMake_SpeedAddV" AddV="10000"/>
+			<!-- <li Name="PracticeFoodConsumeConstant" AddV="-100"/> -->
+			<li Name="FatigueConsumeConstant" AddV="-100"/>
+			<li Name="LingAbsorbSpeed" AddV="1000"/>
+			<li Name="ToleranceTMin" AddV="-9999"/>
+			<li Name="ToleranceTMax" AddV="9999"/>
+			<li Name="FabaoMake_SuccessRateAddV" AddV="1000"/>
+			<li Name="DanMake_SuccessRateAddV" AddV="1000"/>
+			<!-- <li Name="NpcFight_ShieldConversionRate" AddV="50"/>
+			<li Name="NpcFight_SpellPowerAddP" AddP="10"/>
+			<li Name="WorldMapFlySpeedAddP" AddV="9999"/> -->
+		</Properties>
+	</Modifier>
+	
+    <Modifier Name="xian_asd_zhengdaoxg" Type="Normal">
+		<DisplayName>证道</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Desc></Desc>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<LuaClassName>xianasdzhengdaoxiaoguo</LuaClassName>
+		<EffectBind>
+			<li Path="Effect/B/Prefabs/Firefly"/>
+		</EffectBind>
+	</Modifier>
+    
+	<Modifier Name="xian_asd_yuanlijiashenxg" Type="Normal">
+		<DisplayName>愿力加身</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Desc>无尽愿力</Desc>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<LuaClassName>xianasdyuanlijiahsenxiaoguo</LuaClassName>
+	</Modifier>
+    
+    <Modifier Name="xian_asd_gong_hunjingdebuff" Type="Normal">
+		<DisplayName>功法特性</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Desc></Desc>
+		<Duration>3</Duration>
+		<Display>1</Display>
+		<LuaClassName>xianasdhunjingtexing</LuaClassName>
+	</Modifier>
+	
+	<Modifier Name="xian_asd_fa_dunshi" Type="Normal">
+		<DisplayName>遁世</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Desc>不被攻击</Desc>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<LuaClassName>xianasdbiguanxiaoguo</LuaClassName>
+	</Modifier>
+	
+	<Modifier Name="xian_asd_tianqi_linglu" Type="Normal">
+		<DisplayName>灵露</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Desc>弃用</Desc>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<LuaClassName>xianasdtianqilinglu</LuaClassName>
+	</Modifier>
+	
+	<Modifier Name="xian_asd_modifier_chengxiandan" Type="Normal">
+		<DisplayName>成仙丹</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Desc></Desc>
+		<Duration>9</Duration>
+		<Display>1</Display>
+		<LuaClassName>xianasdchengxiandan</LuaClassName>
+	</Modifier>
+	
+	<Modifier Name="xian_asd_cailiao_hulu" Type="Normal">
+		<DisplayName>葫芦</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Desc>定期吐出丹。</Desc>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<LuaClassName>xianasdhuluxiaoguo</LuaClassName>
+	</Modifier>
+	
+	<Modifier Name="xian_asd_modifier_qkjf" Type="Normal">
+		<DisplayName>天地无极，乾坤借法</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Desc></Desc>
+		<Duration>2</Duration>
+		<Display>1</Display>
+		<LuaClassName>xianasdqiankunjiefa</LuaClassName>
+	</Modifier>
+	<Modifier Name="Modifier_QuenchingLabel_Lv4_gushen" Type="Normal">
+		<DisplayName>古神</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Properties>  
+			<li Name="BodyPratice_BodyStrong" AddV="100"/>
+			<li Name="MaxAge" AddV="100"/>
+			<li Name="BodyPratice_BodyRecover" AddV="0.01"/>
+			<li Name="BodyPratice_MaxZhenQi" AddV="100"/>
+			<li Name="BodyPratice_DefenseRecoverZhenQi" AddV="0.01"/>
+			<li Name="BodyPratice_SuperPartRecoverAddP" AddV="1"/>
+			<li Name="BodyPratice_QuenchingSpeed" AddV="1"/>
+			<li Name="BodyPractice_Other_TunaAddp" AddV="1"/>
+			<li Name="BodyPractice_SuperPartAddv_AtkPower" AddV="1"/>
+			<li Name="BodyPractice_SuperPartAddv_DefPower" AddV="1"/>
+			<li Name="BodyPractice_SuperPartAddv_AtkRate" AddV="1"/>
+			<li Name="BodyPractice_SuperPartAddv_DefRate" AddV="1"/>
+			<li Name="BodyPractice_SuperPartAddv_ArmorPenetration" AddV="1"/>
+			<li Name="BodyPractice_SuperPartAddv_CatchFabao" AddV="1"/>
+			<li Name="BodyPractice_EatItemMaxRate" AddV="1"/>
+			<li Name="BodyPractice_EatItemProduceRateAddp" AddV="1"/>
+			<!-- <li Name="BodyPractice_RollAddtion_Cache1" AddV="1"/>
+			<li Name="BodyPractice_RollAddtion_Cache2" AddV="1"/>
+			<li Name="BodyPractice_RollAddtion_Cache3" AddV="1"/> -->
+			<li Name="BodyPractice_RollAddtion_Cache4" AddV="1"/>
+			<li Name="BodyPractice_MaxFoodAddtion" AddV="1"/>
+			<li Name="GodPenaltyAddV" AddV="-1"/>
+			<li Name="WorldMapFlySpeed" AddV="1"/>
+			<li Name="ExperienceFindSpeedAddV" AddV="1"/>
+			<li Name="NutritionToJingYuanK" AddV="1"/>
+			<li Name="NutritionWaterAutoRecover" AddV="1"/>
+			<li Name="ComfyTMin" AddV="-1"/>
+			<li Name="ComfyTMax" AddV="1"/>
+			<li Name="ToleranceTMin" AddV="-1"/>
+			<li Name="ToleranceTMax" AddV="1"/>
+			<li Name="PainTolerance" AddV="1"/>
+			<li Name="FatigueRecoveryConstant" AddV="1"/>
+			<li Name="HappyRecoveryConstant" AddV="1"/>
+			<li Name="PracticeFoodRecoveryConstant" AddV="1"/>
+			<!-- <li Name="NutritionConsumeConstant" AddV="0.5"/> -->
+			<li Name="MindStateBaseValue" AddV="1"/>
+			<li Name="BaseEmotionAddV" AddV="1"/>
+			<li Name="FatigueConsumeConstant" AddV="-1"/>
+			<li Name="HappyConsumeConstant" AddV="-1"/>
+			<li Name="NpcFight_ShieldResistanceToJin" AddV="1"/>
+			<li Name="NpcFight_ShieldResistanceToMu" AddV="1"/>
+			<li Name="NpcFight_ShieldResistanceToShui" AddV="1"/>
+			<li Name="NpcFight_ShieldResistanceToHuo" AddV="1"/>
+			<li Name="NpcFight_ShieldResistanceToTu" AddV="1"/>
+			<li Name="AgeCostSpeed" AddV="-1"/>
+			<li Name="SpeedOfMindStateCoefficient" AddV="-1"/>
+			<li Name="NpcFight_BaseDodgeChance" AddV="1.0"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="Modifier_SuperPart_asd_55_LV1" Type="Normal">
+		<DisplayName>古神之力</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Properties>  
+			<li Name="NpcFight_BaseDodgeChance" AddV="1.0"/>
+			<li Name="NutritionConsumeConstant" AddV="1"/>
+			<li Name="PracticeFoodRecoveryConstant" AddV="1"/>
+			<li Name="BodyPractice_EatItemProduceCountAddp" AddV="1"/>
+			<li Name="BodyPratice_MaxZhenQi" AddV="10000"/>
+			<li Name="BodyPratice_BodyStrong" AddV="100"/>
+		</Properties>
+	</Modifier>	
+    
+    <Modifier Name="Modifier_SuperPart_asd_55_LV2" Type="Normal">
+		<DisplayName>古神之力</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Properties>  
+			<li Name="NpcFight_BaseDodgeChance" AddV="2.0"/>
+			<li Name="NutritionConsumeConstant" AddV="2"/>
+			<li Name="PracticeFoodRecoveryConstant" AddV="2"/>
+			<li Name="BodyPractice_EatItemProduceCountAddp" AddV="2"/>
+			<li Name="BodyPratice_MaxZhenQi" AddV="20000"/>
+			<li Name="BodyPratice_BodyStrong" AddV="200"/>
+		</Properties>
+	</Modifier>
+    
+    <Modifier Name="Modifier_SuperPart_asd_55_LV3" Type="Normal">
+		<DisplayName>古神之力</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Properties>  
+			<li Name="NpcFight_BaseDodgeChance" AddV="3.0"/>
+			<li Name="NutritionConsumeConstant" AddV="3"/>
+			<li Name="PracticeFoodRecoveryConstant" AddV="3"/>
+			<li Name="BodyPractice_EatItemProduceCountAddp" AddV="3"/>
+			<li Name="BodyPratice_MaxZhenQi" AddV="30000"/>
+			<li Name="BodyPratice_BodyStrong" AddV="300"/>
+		</Properties>
+	</Modifier>	
+    
+    <Modifier Name="Modifier_SuperPart_asd_55_LV4" Type="Normal">
+		<DisplayName>古神之力</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Properties>  
+			<li Name="NpcFight_BaseDodgeChance" AddV="4.0"/>
+			<li Name="NutritionConsumeConstant" AddV="4"/>
+			<li Name="PracticeFoodRecoveryConstant" AddV="4"/>
+			<li Name="BodyPractice_EatItemProduceCountAddp" AddV="4"/>
+			<li Name="BodyPratice_MaxZhenQi" AddV="40000"/>
+			<li Name="BodyPratice_BodyStrong" AddV="400"/>
+		</Properties>
+	</Modifier>
+    
+    <Modifier Name="Modifier_SuperPart_asd_55_LV5" Type="Normal">
+		<DisplayName>古神之力</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Properties>  
+			<li Name="NpcFight_BaseDodgeChance" AddV="5.0"/>
+			<li Name="NutritionConsumeConstant" AddV="5"/>
+			<li Name="PracticeFoodRecoveryConstant" AddV="5"/>
+			<li Name="BodyPractice_EatItemProduceCountAddp" AddV="5"/>
+			<li Name="BodyPratice_MaxZhenQi" AddV="50000"/>
+			<li Name="BodyPratice_BodyStrong" AddV="500"/>
+		</Properties>
+	</Modifier>
+    
+    <Modifier Name="Modifier_SuperPart_asd_55_LV6" Type="Normal">
+		<DisplayName>古神之力</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Properties>  
+			<li Name="NpcFight_BaseDodgeChance" AddV="6.0"/>
+			<li Name="NutritionConsumeConstant" AddV="6"/>
+			<li Name="PracticeFoodRecoveryConstant" AddV="6"/>
+			<li Name="BodyPractice_EatItemProduceCountAddp" AddV="6"/>
+			<li Name="BodyPratice_MaxZhenQi" AddV="60000"/>
+			<li Name="BodyPratice_BodyStrong" AddV="600"/>
+		</Properties>
+	</Modifier>
+    
+    <Modifier Name="Modifier_SuperPart_asd_55_LV7" Type="Normal">
+		<DisplayName>古神之力</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Properties>  
+			<li Name="NpcFight_BaseDodgeChance" AddV="7.0"/>
+			<li Name="NutritionConsumeConstant" AddV="7"/>
+			<li Name="PracticeFoodRecoveryConstant" AddV="7"/>
+			<li Name="BodyPractice_EatItemProduceCountAddp" AddV="7"/>
+			<li Name="BodyPratice_MaxZhenQi" AddV="70000"/>
+			<li Name="BodyPratice_BodyStrong" AddV="700"/>
+		</Properties>
+	</Modifier>
+    
+    <Modifier Name="Modifier_SuperPart_asd_55_LV8" Type="Normal">
+		<DisplayName>古神之力</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Properties>  
+			<li Name="NpcFight_BaseDodgeChance" AddV="8.0"/>
+			<li Name="NutritionConsumeConstant" AddV="8"/>
+			<li Name="PracticeFoodRecoveryConstant" AddV="8"/>
+			<li Name="BodyPractice_EatItemProduceCountAddp" AddV="8"/>
+			<li Name="BodyPratice_MaxZhenQi" AddV="80000"/>
+			<li Name="BodyPratice_BodyStrong" AddV="800"/>
+		</Properties>
+	</Modifier>
+    
+    <Modifier Name="Modifier_SuperPart_asd_55_LV9" Type="Normal">
+		<DisplayName>古神之力</DisplayName>
+		<Desc></Desc>
+		<MaxStack>0</MaxStack>
+		<Duration>-1</Duration>
+		<Properties>  
+			<li Name="NpcFight_BaseDodgeChance" AddV="9.0"/>
+			<li Name="NutritionConsumeConstant" AddV="9"/>
+			<li Name="PracticeFoodRecoveryConstant" AddV="9"/>
+			<li Name="BodyPractice_EatItemProduceCountAddp" AddV="9"/>
+			<li Name="BodyPratice_MaxZhenQi" AddV="90000"/>
+			<li Name="BodyPratice_BodyStrong" AddV="900"/>
+		</Properties>
+	</Modifier>
+	
+	<Modifier Name="xian_asd_Body_gushenti" Type="Normal">
+		<DisplayName>古神体</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Desc></Desc>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<LuaClassName>xianasdbodyjinshen</LuaClassName>
+		<EffectBind>
+			<li Path="Effect/B/Prefabs/Firefly"/>
+		</EffectBind>
+	</Modifier>
+</List></ModifierDefs>

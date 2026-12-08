@@ -1,0 +1,186 @@
+<Stories><List>	
+	
+	<Story Name="xian_shuayaos">
+		<DisplayName>刷新</DisplayName>
+		<Desc>[NAME]刷新</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>加入弟子3人</Display> 
+				<OKResult><![CDATA[	
+					me:AddJoiners(3,10,0,10,10,10,10,10)
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>299天</Display>
+				<OKResult>GameMain:GetMod("BuildModeHelper"):ChangeDay(299)</OKResult>
+			</li>
+			<li>
+				<Display>妖兽攻山</Display>
+				<OKResult>
+					<![CDATA[	
+						me:AddManyYaoShou(nil,12,5,5,"Item_SoulPearl")
+					]]>	
+				</OKResult>
+			</li>
+			<li>
+				<Display>蛟龙</Display>
+				<OKResult>
+				<![CDATA[	
+					Map:CallBoss("Boss_Long", me.npcObj.Key)
+				]]>	
+				</OKResult>
+			</li>
+			<li>
+				<Display>凤凰</Display>
+				<OKResult>
+				<![CDATA[	
+					Map:CallBoss("Boss_Feng", me.npcObj.Key)
+				]]>	
+				</OKResult>
+			</li>
+			<li>
+				<Display>烛龙</Display>
+				<OKResult>
+				<![CDATA[	
+					Map:CallBoss("Boss_Zhulong", me.npcObj.Key)
+				]]>	
+				</OKResult>
+			</li>
+			<li>
+				<Display>满修为后直接突破</Display>
+				<OKResult>
+				<![CDATA[	
+					me:NeckBroken()
+				]]>	
+				</OKResult>
+			</li>
+			<li>
+				<Display>离开</Display>
+				<OKResult>
+					
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+	
+	<Story Name="xian_xiulian_asd">
+		<DisplayName>修炼</DisplayName>
+		<Desc>[NAME]修炼</Desc>
+		<Kind>None</Kind>
+		<Selections>
+			<li>
+				<Display>功法</Display>
+				<OKResult>
+					<![CDATA[
+						if world:IsGongUnLocked("xian_asd_hunjing") == false then
+							me:AddMsg("[NAME]获得了魂经。")
+							me:UnLockGong("xian_asd_hunjing")
+						end	
+						if world:IsGongUnLocked("God_Gong_1") == false then
+							me:AddMsg("[NAME]获得了九天应元雷声普化玉书。")
+							me:UnLockGong("God_Gong_1")
+						end
+						if world:IsGongUnLocked("Gong_1_Shui") == false then
+							me:AddMsg("[NAME]获得了太和十六洞天。")
+							me:UnLockGong("Gong_1_Shui")
+						end
+						if world:IsGongUnLocked("Gong_2_Mu") == false then
+							me:AddMsg("[NAME]获得了己寅九冲多宝真解。")
+							me:UnLockGong("Gong_2_Mu")
+						end
+						if world:IsGongUnLocked("Gong_4_None") == false then
+							me:AddMsg("[NAME]获得了玉清仙法。")
+							me:UnLockGong("Gong_4_None")
+						end
+						if world:IsGongUnLocked("Gong_6_Huo") == false then
+							me:AddMsg("[NAME]获得了九转金丹直指。")
+							me:UnLockGong("Gong_6_Huo")
+						end
+						if world:IsGongUnLocked("Gong_9_Mu") == false then
+							me:AddMsg("[NAME]获得了长生六道轮回经。")
+							me:UnLockGong("Gong_9_Mu")
+						end
+						if world:IsGongUnLocked("Gong_10_Huo") == false then
+							me:AddMsg("[NAME]获得了三阳三昧丙丁炼火诀。")
+							me:UnLockGong("Gong_10_Huo")
+						end
+						if world:IsGongUnLocked("Gong_11_Tu") == false then
+							me:AddMsg("[NAME]获得了葵花炼神大法。")
+							me:UnLockGong("Gong_11_Tu")
+						end
+						if world:IsGongUnLocked("Gong_12_None") == false then
+							me:AddMsg("[NAME]获得了太元五符云箓。")
+							me:UnLockGong("Gong_12_None")
+						end
+						if world:IsGongUnLocked("xian_asd_Body_Gong_55") == false then
+							me:AddMsg("[NAME]获得了古神诀。")
+							me:UnLockGong("xian_asd_Body_Gong_55")
+						end
+					]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>神民1000000</Display>
+				<OKResult>
+					<![CDATA[
+						me:AddGodPopulation(1000000)
+					]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>神修心境6层</Display>
+				<OKResult>
+					<![CDATA[
+						me.npcObj.PropertyMgr.Practice.GodPracticeData.MindStateMaxLevel = 5
+						me.npcObj.PropertyMgr.Practice.GodPracticeData:MindStateLevelLevelUp()
+						me.npcObj.Needs:AddNeedValue(CS.XiaWorld.g_emNeedType.MindState,700)
+					]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>开辟10格神国</Display>
+				<OKResult>
+					<![CDATA[
+						for i=1,10 do
+							me.npcObj.PropertyMgr.Practice.GodPracticeData:AddCellWill()
+						end
+					]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>开辟50格神国</Display>
+				<OKResult>
+					<![CDATA[
+						for i=1,50 do
+							me.npcObj.PropertyMgr.Practice.GodPracticeData:AddCellWill()
+						end
+					]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>自杀</Display>
+				<OKResult>
+				<![CDATA[
+					me:AddDamage("xian_asd_ttjq","Brain",1,XT("通天剑气"))
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>老虎</Display>
+				<OKResult>
+				<![CDATA[
+					ThingMgr:AddNpc("xian_asd_shanjun",me.npcObj.Key,Map,g_emFightCamp.None)
+				]]>
+				</OKResult>
+			</li>
+			<li>
+				<Display>离开</Display>
+				<OKResult>
+					
+				</OKResult>
+			</li>
+		</Selections>
+	</Story>
+</List></Stories>

@@ -1,0 +1,353 @@
+﻿<ThingDefs><List>
+	<ThingDef Type="Building" Name="xian_asd_PenZai3" Parent="Building_PenZai2">
+	<TexPath>res\Sprs\buildingnew\building_penjing03</TexPath>
+	<TexScale>0.8</TexScale>
+	<ThingName>迎仙</ThingName>	
+	<SelectAble>1</SelectAble>
+	<ColliderKind>NoPass</ColliderKind>
+	<MaxHitPoints>1000000000</MaxHitPoints>
+	<Building>
+		<SnowRenderData>
+			<x>2.9</x>
+			<y>4.1</y>
+			<z>1</z>
+		</SnowRenderData>
+        <StuffCategories>
+            
+        </StuffCategories>
+        <CostItems>
+            
+        </CostItems>
+        <CostStuffCount>0</CostStuffCount>
+	</Building>
+	<StoryBnts>
+		<li Name="功能" Desc="功能。" Appoint="3" Story="xian_shuayaos" Cost="1" Icon="res/Sprs/ui/icon_hand"/>
+		<li Name="给予物品" Desc="给予物品。" Appoint="3" Story="xian_Story_sw" Cost="1" Icon="res/Sprs/ui/icon_hand"/>
+		<li Name="修炼" Desc="修炼。" Appoint="3" Story="xian_xiulian_asd" Cost="1" Icon="res/Sprs/ui/icon_hand"/>
+		<li Name="进入" Desc="进入无尽之域。" Appoint="2" Story="xian_Story_asd_wjzy" Cost="1" Icon="res/Sprs/ui/icon_hand"/>
+	</StoryBnts>
+	</ThingDef>	
+
+	<ThingDef Type="Building" Name="xian_asd_hjdyh" Parent="ProductionBase">	
+	<ThingName>仙</ThingName>	
+	<Desc>进行制造。</Desc>
+	<TexScale>0.7</TexScale>
+	<TexPath>res/Sprs/buildingnew/building_ManufacturingStation1a</TexPath>
+	<BlockLight>1</BlockLight>
+	<SelectAble>1</SelectAble>	
+	<CastShadow>1</CastShadow>
+	<Beauty>5</Beauty>
+	<Collider>
+		<!--(0Empty 1Base)+(2EmptyCenter 4EmptyWorkspace)-->
+		<Data>
+			[3,1],
+			[4,0],
+		</Data>
+		<OffsetGroup>
+			<li><x>-0.5</x><y>0.75</y></li>
+			<li><x>0.35</x><y>0.81</y></li>
+			<li><x>0.5</x><y>0.75</y></li>
+			<li><x>-0.3</x><y>-0.04</y></li>
+		</OffsetGroup>
+		<WorkOffset>
+			<li Index="0" X="0.55" Y="0.76" Ang="1" Dir="Down"/>
+			<li Index="0" X="0.67" Y="-0.6" Ang="1" Dir="Left"/>
+			<li Index="0" X="-0.46" Y="-0.4" Ang="1" Dir="Up"/>
+			<li Index="0" X="-0.5" Y="0.4" Ang="1" Dir="Right"/>
+		</WorkOffset>
+	</Collider>
+	<Building>
+		<BePackage>1</BePackage>
+		<TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+		<CanMakeRoom>0</CanMakeRoom>
+		<WorkAnimation>produce</WorkAnimation>
+		<WorkTexPath>res/Sprs/buildingnew/building_ManufacturingStation1b</WorkTexPath>
+		<Orientation>F,B,R</Orientation>
+		<BeMade>
+			<WorkToMake>150</WorkToMake>
+			<Quality>0</Quality>
+			<StuffCategories>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+			</StuffCategories>
+			<CostStuffCount>8</CostStuffCount>
+		</BeMade>
+		<SnowRenderData>
+			<x>3.13</x>
+			<y>3.9</y>
+			<z>1</z>
+		</SnowRenderData>
+		<ProducePriority>1</ProducePriority>
+		<ProduceKind>Handwork</ProduceKind>
+		<Produces>
+			<Produce>
+				<ThingDef>Item_Wonder_BaBaoGongDe</ThingDef>
+				<Display>八宝功德之心</Display>
+				<Count>1</Count>
+			</Produce>
+			<Produce>
+				<ThingDef>Item_Wonder_WanDaoZunFaZuo</ThingDef>
+				<Display>万道尊法之心</Display>
+				<Count>1</Count>
+			</Produce>
+			<Produce>
+				<ThingDef>Item_Wonder_QiQingQingTongShu</ThingDef>
+				<Display>七情之心</Display>
+				<Count>1</Count>
+			</Produce>
+			<Produce>
+				<ThingDef>Item_Wonder_ZhouTianXingDouPan</ThingDef>
+				<Display>周天星斗之心</Display>
+				<Count>1</Count>
+			</Produce>
+			<Produce>
+				<ThingDef>Item_Wonder_WuLongXuanJinTa</ThingDef>
+				<Display>玄阳之心</Display>
+				<Count>1</Count>
+			</Produce>
+			<Produce>
+				<ThingDef>Item_Wonder_ShuShanJianChi</ThingDef>
+				<Display>剑之心</Display>
+				<Count>1</Count>
+			</Produce>
+			<Produce>
+				<ThingDef>Item_Wonder_LingYuFeng</ThingDef>
+				<Display>灵玉之心</Display>
+				<Count>1</Count>
+			</Produce>
+			<Produce>
+				<ThingDef>Item_Wonder_WanGuXieFaTan</ThingDef>
+				<Display>万骨之心</Display>
+				<Count>1</Count>
+			</Produce>
+			<Produce>
+				<ThingDef>Item_Wonder_XuanCiTianKeng</ThingDef>
+				<Display>玄磁之心</Display>
+				<Count>1</Count>
+			</Produce>
+			<Produce>
+				<ThingDef>Item_Wonder_QiShaShenBei</ThingDef>
+				<Display>七杀之心</Display>
+				<Count>1</Count>
+			</Produce>
+			<Produce>
+				<ThingDef>Item_Wonder_XuanYinShengQuan</ThingDef>
+				<Display>玄阴之心</Display>
+				<Count>1</Count>
+			</Produce>
+			<Produce>
+				<ThingDef>Item_JinEssence</ThingDef>
+				<Display>琅琊果</Display>
+				<Count>1</Count>
+			</Produce>
+			<Produce>
+				<ThingDef>Item_MuEssence</ThingDef>
+				<Display>木枯藤</Display>
+				<Count>1</Count>
+			</Produce>
+			<Produce>
+				<ThingDef>Item_ShuiEssence</ThingDef>
+				<Display>五色金莲</Display>
+				<Count>1</Count>
+			</Produce>
+			<Produce>
+				<ThingDef>Item_HuoEssence</ThingDef>
+				<Display>朱果</Display>
+				<Count>1</Count>
+			</Produce>
+			<Produce>
+				<ThingDef>Item_TuEssence</ThingDef>
+				<Display>赭黄精</Display>
+				<Count>1</Count>
+			</Produce>
+		</Produces>
+	</Building>
+	</ThingDef>
+
+	<ThingDef Type="Building" Name="xian_asd_Cushion" Parent="FurnitureBase">
+	<ThingName>仙蒲团</ThingName>
+	<MaxHitPoints>100000</MaxHitPoints>
+	<FrameStep>1</FrameStep>	
+	<TileID>0</TileID>
+	<Desc></Desc>
+	<Tags>
+		<Tag Name="Sitable" Level="1"/>
+		<Tag Name="Practice" Level="15"/>
+	</Tags>
+	<TexScale>0.9</TexScale>
+	<ElementKind>Mu</ElementKind>
+	<TexPath>res/Sprs/buildingnew/building_putuan1a</TexPath>
+	<!-- <ClassName></ClassName> -->
+	<SelectAble>1</SelectAble>	
+	<CastShadow>0</CastShadow>
+	<BlockLight>0</BlockLight>	
+	<Rate>1</Rate>
+	<Beauty>10</Beauty>
+	<Collider>
+		<!--(0Empty 1Base)+(2EmptyCenter 4EmptyWorkspace)-->
+		<Data>
+		[6],
+		</Data>
+		<WorkOffset>
+			<li Index="0"  X="0" Y="0" Ang="181"/>
+		</WorkOffset>
+	</Collider>
+	<Light>
+		<Value>40</Value><!--光环强度 -->
+		<Failing>0.95</Failing><!--衰减率 -->
+		<FailRadius>2</FailRadius><!--开始衰减半径-->
+		<Radius>5</Radius><!--最大半径 -->
+		<Color>DC143C80</Color><!--光源颜色 -->
+	</Light>
+	<Flammability>
+			<Flammability>-1</Flammability><!--可燃性 -->
+	</Flammability>
+	<Building>
+		<OwnerCount>1</OwnerCount>
+		<NoFight>1</NoFight>
+		<NoFengshui>1</NoFengshui>
+		<BePackage>1</BePackage>
+		<TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+		<WorkTexPath>res/Sprs/buildingnew/building_putuan1a</WorkTexPath>
+		
+		<PracticeEffectiveness>0.5</PracticeEffectiveness>
+		<BeMade>
+			<WorkToMake>50</WorkToMake>
+			<Quality>0</Quality>
+			<StuffCategories>
+				<Stuff name = "MetalBlock"/>
+				<Stuff name = "WoodBlock"/>
+				<Stuff name = "RockBlock"/>
+			</StuffCategories>
+			<CostStuffCount>1</CostStuffCount>
+		</BeMade>
+		<SnowRenderData>
+			<x>3.2</x>
+			<y>3.5</y>
+			<z>1</z>
+		</SnowRenderData>
+	</Building>
+	<Ling>
+		<AddionLing>0</AddionLing><!--聚灵 -->
+		<AddionRadius>15</AddionRadius><!--附加灵气场最大辐射半径 -->
+		<AddionFailing>0.9</AddionFailing><!--附加灵气场衰减率 -->
+		<AddionFailRadius>10</AddionFailRadius><!--附加灵气场开始衰减半径 -->
+		<LingNum>10</LingNum><!--初始灵气含量 -->
+		<!-- <LingSource>99999999</LingSource> -->
+		<Attenuation>0.9</Attenuation><!--附加灵气场数值 -->
+		<Absorption>0</Absorption><!--灵气吸取率 -->
+		<Accommodate>100</Accommodate><!--容纳率 -->
+	</Ling>
+	<Element>
+		<Kind>Mu</Kind><!--五行属性 -->
+		<Value>25</Value><!--数值 -->
+		<Radius>5</Radius><!--最大辐射半径 -->
+		<Failing>0.8</Failing><!--衰减率 -->
+		<FailRadius>2</FailRadius><!--开始衰减半径 -->
+	</Element>
+	</ThingDef>	
+
+	<ThingDef Type="Building" Name="xian_asd_dilao" Parent="FurnitureBase">
+		<ThingName>地牢</ThingName>
+		<Desc>地牢可解锁奇观。</Desc>
+		<Beauty>120</Beauty>
+		<NoElementKind>1</NoElementKind>
+		<ElementKind>None</ElementKind>
+		<Tags>
+			<Tag Name="Sitable" Level="1"/>
+			<Tag Name="Practice" Level="20"/>
+		</Tags>
+		<TexScale>5</TexScale>
+		<TexPath>Spr\Building\xian_asd_1.png</TexPath>
+		<SelectAble>1</SelectAble>
+		<CastShadow>0</CastShadow>
+		<BlockLight>0</BlockLight>
+			<Collider>
+				<!--(0Empty 1Base)+(2EmptyCenter 4EmptyWorkspace)-->
+				<Data>
+				[1,5,1],
+				[5,5,5],
+				[1,5,1],
+				</Data>
+				<WorkOffset>
+					<li Index="0"  X="0" Y="0" Ang="181"/>
+				</WorkOffset>
+				<Offset>
+			
+		</Offset>
+			</Collider>
+		<Building>
+			<OwnerCount>5</OwnerCount>
+			<NoFengshui>1</NoFengshui>
+			<RoomKind>None</RoomKind>
+			<TerrainAffordanceNeeded>Ground</TerrainAffordanceNeeded>
+			<BePackage>1</BePackage>
+			<NoFight>1</NoFight>
+			<PracticeEffectiveness>1</PracticeEffectiveness>
+			<BeMade>
+				<WorkToMake>150</WorkToMake>
+				<Quality>0</Quality>
+				<StuffCategories>
+	
+					<Stuff name = "WoodBlock"/>
+
+				</StuffCategories>
+				<CostStuffCount>60</CostStuffCount>
+				<CostItems>
+				</CostItems>
+			</BeMade>
+		</Building>
+		<Ling>
+			<AddionLing>100000</AddionLing>
+			<AddionRadius>9</AddionRadius>
+			<AddionFailing>0.01</AddionFailing>
+			<AddionFailRadius>5</AddionFailRadius>
+							
+			<Attenuation>0.1</Attenuation>
+			<Absorption>1</Absorption>
+			<Accommodate>1600</Accommodate>
+			<LingSource>10000</LingSource>
+		</Ling>
+		<Element>
+			<Kind>None</Kind>
+			<Value>12</Value>
+			<Radius>5</Radius>
+		</Element>
+		<StoryBnts>
+			<li Name="进入" Desc="地牢。" Appoint="3" Story="xian_Story_asd_dilao" Cost="1" Icon="res/Sprs/ui/icon_hand"/>
+			<li Name="拍卖会邀请函" Desc="查看此物。" Story="Story_Item_OpenAuction" Appoint="3" Cost="1" Icon="res/Sprs/ui/icon_shiyong01"/>
+		</StoryBnts>
+	</ThingDef>
+
+	<ThingDef Type="Building" Name="xian_asd_qiang11" Parent="WallBase">
+		<TileID>-11</TileID>
+		<ThingName>仙墙</ThingName>
+		<Desc>不催的建筑结构，可以和山体一起围成封闭的房屋。房间最小需要3格，最大不能超过400格。</Desc>
+		<Beauty>15</Beauty>
+		<MaxHitPoints>30000000</MaxHitPoints>
+		<Flammability>
+			<Flammability>-1</Flammability>
+		</Flammability>
+		<Building>
+			<NoFight>1</NoFight>
+			<BeMade>
+				<InheritStuffTileID>1</InheritStuffTileID>
+			</BeMade>
+		</Building>
+	</ThingDef>
+
+	<ThingDef Type="Building" Name="xian_asd_Door11" Parent="DoorBase">		
+		<TexPath>res/Sprs/buildingnew/building_door</TexPath>
+		<ThingName>仙门</ThingName>
+		<Desc>不催的结构建筑，可供人进出房间。\n(同方向且连在一起的门视为一个门)</Desc>
+		<Beauty>15</Beauty>
+		<MaxHitPoints>30000000</MaxHitPoints>
+		<Flammability>
+			<Flammability>-1</Flammability>
+		</Flammability>
+		<Building>
+			<NoFight>1</NoFight>
+		</Building>
+	</ThingDef>
+</List></ThingDefs>

@@ -1,0 +1,28 @@
+<BodyQuenchingLabelDefs><List>
+	<Def Name="QuenchingLabel_Lv4_asd_gushen">
+		<DisplayName>古神星力</DisplayName>
+		<Group></Group>		
+		<Desc>[size=10][color=#D06508]\n古神吞噬星辰一切威力1，坚韧1，几率0.09[/color][/size]</Desc>
+		<MaxLevel>999999</MaxLevel>
+		<Rate>12</Rate>
+		<Modifier>Modifier_QuenchingLabel_Lv4_gushen</Modifier>
+		<SuperPartProperties>
+			<li Name="AtkPower" BAddV="1000"/>
+			<li Name="DefPower" BAddV="1000"/>
+			<li Name="AtkRate" BAddV="0.09"/>
+			<li Name="DefRate" BAddV="0.09"/>
+		</SuperPartProperties>
+	</Def>
+	
+	<Def Name="QuenchingLabel_Lv4_asd_zizhi">
+		<DisplayName>古神资质</DisplayName>
+		<Group></Group>		
+		<Desc>[size=10][color=#D06508]\n提高淬体条目[/color][/size]</Desc>
+		<MaxLevel>9</MaxLevel>
+		<Rate>12</Rate>
+		<Modifier>Modifier_SuperPart_Wolf_2</Modifier>
+		<SuperPartProperties>
+			
+		</SuperPartProperties>
+	</Def>
+</List></BodyQuenchingLabelDefs>

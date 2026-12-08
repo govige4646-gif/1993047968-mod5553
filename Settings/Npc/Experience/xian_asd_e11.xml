@@ -1,0 +1,21 @@
+﻿<Experiences><List>
+	<Experience Name="xian_asd_jingli_ziyuan">
+		<DisplayName>资源</DisplayName>
+		<Desc></Desc>
+		<Point>3</Point>
+		<ModifierDef>
+			<Skills>
+				
+			</Skills>
+		</ModifierDef>
+		<Esoterics>
+			
+		</Esoterics>
+		<Items>
+			<li Name= "Item_LingStoneLeftover" Count="100"/>
+			<li Name= "Item_WoodLeftover" Count="100"/>
+			<li Name= "Item_RoughWoodBlock" Count="500"/>
+			<li Name= "Item_LingStoneBlock" Count="500"/>
+		</Items>
+	</Experience>
+</List></Experiences>

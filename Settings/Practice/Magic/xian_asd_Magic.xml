@@ -1,0 +1,510 @@
+﻿<Magics><List>
+	<Magic Name="xian_asd_shengzhang">
+		<DisplayName>木之生发</DisplayName>
+		<Desc>10000000的生长速度。</Desc>
+		<Icon>res\Sprs\ui\icon_yumu01</Icon>
+		<Kind>Good</Kind>
+		<Ani>shentong3</Ani>
+		<Param1>0</Param1><!--施法时间-->
+		<Param2>10000000</Param2><!--生长倍速-->
+		<Param3>300</Param3><!--作用时长-->
+		<!-- <CostLing></CostLing> -->
+		<CMD>PlantGrowUp</CMD>
+		<SelectType>Plant</SelectType>
+	</Magic>
+
+	<Magic Name="xian_asd_linghunbumie" Type="Class">
+		<DisplayName>治疗</DisplayName>
+		<Desc>治疗目标</Desc>
+		<Icon>res\Sprs\ui\icon_tahuazizai01</Icon>
+		<Ani>shentong2</Ani>
+		<Kind>None</Kind>
+		<Param1>1</Param1><!--施法时间-->	
+		<CostLing>0</CostLing>
+		<SelectMode>Single</SelectMode>
+		<TargetAni>dazuo</TargetAni>
+		<ClassName>xianasdhuiling</ClassName>
+		<SelectTarget>Npc</SelectTarget>
+		<TargetDesc>请选择一名角色。</TargetDesc>
+	</Magic>
+
+	<Magic Name="xian_asd_hunling" Type="Class">
+		<DisplayName>魂灵</DisplayName>
+		<Desc>收取魂灵</Desc>
+		<Icon>res\Sprs\ui\icon_tahuazizai01</Icon>
+		<CMD>dasda</CMD>
+		<CostLing>0</CostLing>
+		<SelectMode>Rect</SelectMode>
+		<TargetAni>dazuo</TargetAni>
+		<SelectTarget>Point</SelectTarget>
+		<ClassName>xianasdhunling</ClassName>
+		<TargetDesc>请选择</TargetDesc>
+		<MaxArea>1000</MaxArea>
+	</Magic>
+	
+	<Magic Name="xian_asd_si" Type="Class">
+		<DisplayName>炼化</DisplayName>
+		<Desc>炼化人物植物得物品</Desc>
+		<CMD>dasda</CMD>
+		<Icon>res\Sprs\ui\icon_tahuazizai01</Icon>
+		<CostLing>0</CostLing>
+		<SelectMode>Rect</SelectMode>
+		<TargetAni>dazuo</TargetAni>
+		<SelectTarget>NoBuilding</SelectTarget>
+		<ClassName>xianasdqusi</ClassName>
+		<TargetDesc>请选择</TargetDesc>
+		<MaxArea>1000</MaxArea>
+	</Magic>
+	
+	<Magic Name="xian_asd_qianghua" Type="Class">
+		<DisplayName>复制</DisplayName>
+		<Desc>物品最大堆叠9999</Desc>
+		<CMD>dasda</CMD>
+		<Icon>res\Sprs\ui\icon_tahuazizai01</Icon>
+		<CostLing>0</CostLing>
+		<SelectMode>Rect</SelectMode>
+		<TargetAni>dazuo</TargetAni>
+		<SelectTarget>Point</SelectTarget>
+		<TargetDesc>请选择</TargetDesc>
+		<MaxArea>1000</MaxArea>
+		<ClassName>xianasdqianghua</ClassName>
+	</Magic>
+
+	<Magic Name="xian_asd_tianqi">
+		<DisplayName>仙·灵气天气</DisplayName>
+		<Desc>利用神通改变天气地图999999的灵气。</Desc>
+		<Icon>res\Sprs\ui\icon_qiuyu01</Icon>
+		<Kind>Good</Kind>
+		<Ani>shentong1</Ani>
+		<Param1>2</Param1><!--施法时间-->
+		<sParam1>xian_asd_xinqing</sParam1><!--天气名称，可以用逗号隔开-->
+		<CostLing>0</CostLing>
+		<!-- <CostGong>0</CostGong> -->
+		<CostAge>0</CostAge>
+		<CMD>AbsorbGong_15</CMD>
+	</Magic>
+
+	<Magic Name="xian_asd_changmian">
+		<DisplayName>长眠</DisplayName>
+		<Desc>在长眠中修炼，会快速消耗寿命和精元。可以快速获得修为，并提升灵气最大值。</Desc>
+		<Icon>res\Sprs\ui\icon_ruding01</Icon>
+		<Param1>1000</Param1><!--修炼速度加成-->
+		<Param2>0.5</Param2><!--寿命消耗/秒-->
+		<Param3>0.000001</Param3><!--精元消耗倍率-->
+		<CostLing>0</CostLing>
+		<CostAge>0</CostAge>
+		<Penalty>-1</Penalty>
+		<ScoreBase>0</ScoreBase>
+		<ScoreGood>10</ScoreGood>
+		<ScoreBad>0</ScoreBad>
+		<CMD>ClosedDoor</CMD>
+		<SelectType>CloseDoor</SelectType>
+	</Magic>
+
+	<Magic Name="xian_asd_kuangwu" Type="Class">
+		<DisplayName>造石术</DisplayName>
+		<Desc>在一片区域中制作矿山。</Desc>
+		<CMD>dasda</CMD>
+		<Icon>res\Sprs\ui\icon_youcui01</Icon>
+		<SelectMode>Rect</SelectMode>
+		<TargetAni>dazuo</TargetAni>
+		<SelectTarget>NoBuilding</SelectTarget>
+		<ClassName>xianasdzaoshi</ClassName>
+		<TargetDesc>请选择一块空地</TargetDesc>
+		<MaxArea>1000</MaxArea>
+		<CostLing>0</CostLing>
+	</Magic>
+	
+	<Magic Name="xian_asd_quanhua" Type="Class">
+		<DisplayName>仙·劝化</DisplayName>
+		<Desc>劝化友方或者中立内门角色，尝试将其转化为核心信徒。</Desc>
+		<Icon>res\Sprs\ui\icon_tongxiu01</Icon>
+		<TargetDesc>请选择需要劝化的角色</TargetDesc>
+		<Param1>1</Param1><!--消耗时间-->
+		<SelectMode>Single</SelectMode>
+		<SelectTarget>Npc</SelectTarget>
+		<Ani>chuangong1</Ani>
+		<ClassName>xianasdquanhua</ClassName>
+		<CostFaith>100000</CostFaith>
+	</Magic>
+	
+	<Magic Name="xian_asd_hhcss" Type="Class">
+		<DisplayName>仙·还魂重生术</DisplayName>
+		<Desc>将一名弥留，死亡角色复活。</Desc>
+		<Icon>res\Sprs\ui\icon_tongxiu01</Icon>
+		<TargetDesc>请选择已死亡或弥留的角色</TargetDesc>	
+		<Param1>5</Param1><!--消耗时间-->
+		<SelectMode>Single</SelectMode>
+		<SelectTarget>Npc</SelectTarget>
+		<Ani>chuangong1</Ani>
+		<ClassName>xianasdhhcss</ClassName>
+	</Magic>
+	
+	<Magic Name="xian_asd_lansexingyunjinghua" Type="Class">
+		<DisplayName>蓝色星云·净化</DisplayName>
+		<Desc>在一片区域中提升物品本质。</Desc>
+		<CMD>dasda</CMD>
+		<Icon>res\Sprs\ui\icon_youcui01</Icon>
+		<SelectMode>Rect</SelectMode>
+		<TargetAni>dazuo</TargetAni>
+		<SelectTarget>Point</SelectTarget>
+		<ClassName>xianasdlsxyjh</ClassName>
+		<TargetDesc>请选择</TargetDesc>
+		<MaxArea>1000</MaxArea>
+		<CostLing>0</CostLing>
+	</Magic>
+	
+	<Magic Name="xian_asd_lansexingyundingshen" Type="Class">
+		<DisplayName>蓝色星云·定身</DisplayName>
+		<Desc>定身生物。</Desc>
+		<Icon>res\Sprs\ui\icon_youcui01</Icon>
+		<Param1>5</Param1><!--消耗时间-->
+		<SelectMode>Single</SelectMode>
+		<SelectTarget>Npc</SelectTarget>
+		<Ani>shentong1</Ani>
+		<ClassName>xianasdlsxyds</ClassName>
+		<TargetDesc>请选择</TargetDesc>
+		<CostLing>0</CostLing>
+	</Magic>
+	
+	<Magic Name="xian_asd_xs_jyls">
+		<DisplayName>仙·九幽炼神</DisplayName>
+		<Desc>以九幽之力炼化一个生物的魂魄，以此增加自身修为，并同时获取参悟。目标悟性越高，效果越强，增加业力。</Desc>
+		<Icon>res\Sprs\ui\icon_sheshen01</Icon>
+		<Kind>VeryBad</Kind>
+		<Ani>shentong6</Ani>
+		<Param1>2</Param1><!--施法时间-->
+		<Param2>0.1</Param2><!--修为 目标悟性 *  0.3%  * 当前境界所需修为-->
+		<Param3>1500</Param3><!--参悟获取 悟性*X-->
+		<CostLing>50</CostLing>
+		<Penalty>100</Penalty>
+		<ScoreBase>0</ScoreBase>
+		<ScoreBad>0</ScoreBad>
+		<CMD>AbsorbGong_3</CMD>
+		<SelectType>Npc</SelectType>
+	</Magic>
+    
+    <Magic Name="xian_asd_xiulianzhishu" Type="Class">
+		<DisplayName>修炼之术</DisplayName>
+		<Desc>修炼灵气每次魂灵数的最大灵气</Desc>
+		<Icon>res\Sprs\ui\icon_zhoutian01</Icon>
+		<Param1>100</Param1><!--施法时间-->
+		<SelectMode>None</SelectMode>
+		<TargetAni>dazuo</TargetAni>
+		<ClassName>xianasdxiulianfalixianqi</ClassName>
+	</Magic>
+	
+	<Magic Name="xian_asd_zaohuadongwu" Type="Class">
+		<DisplayName>创造生灵</DisplayName>
+		<Desc>在一片区域中诞生生灵。</Desc>
+		<CMD>dasda</CMD>
+		<Icon>res\Sprs\ui\icon_youcui01</Icon>
+		<SelectMode>Rect</SelectMode>
+		<TargetAni>dazuo</TargetAni>
+		<SelectTarget>NoBuilding</SelectTarget>
+		<ClassName>xianasddongwu</ClassName>
+		<TargetDesc>请选择一块空地</TargetDesc>
+		<MaxArea>200</MaxArea>
+		<CostLing>0</CostLing>
+	</Magic>
+	
+	<Magic Name="xian_asd_yuanlijiashen" Type="Class">
+		<DisplayName>愿力加身</DisplayName>
+		<Desc>神修获得无尽愿力，对神修使用，再次使用可取消效果。</Desc>
+		<Icon>res\Sprs\ui\icon_qiuyu01</Icon>
+		<Kind>None</Kind>
+		<Ani>shentong1</Ani>
+		<Param1>5.0</Param1><!--施法时间-->
+		<CostLing>0</CostLing>
+		<ClassName>xianasdyuanlijiashen</ClassName>
+	</Magic>
+	
+	<Magic Name="xian_asd_fa_biguan" Type="Class">
+		<DisplayName>闭关</DisplayName>
+		<Desc>岁月流逝，自身不被攻击。</Desc>
+		<Icon>res\Sprs\ui\icon_qiuyu01</Icon>
+		<Kind>None</Kind>
+		<Ani>dazuo</Ani>
+		<Param1>999999.0</Param1><!--施法时间-->
+		<CostLing>0</CostLing>
+		<ClassName>xianasdfabiguan</ClassName>
+	</Magic>
+	
+	<Magic Name="xian_asd_Magic_Body_JingXi" Type="Class">
+		<DisplayName>鲸息吐纳法</DisplayName>
+		<Desc>在目标地点发动剧烈的吐纳，效率是平常的百倍。</Desc>
+		<Icon>res\Sprs\ui\icon_jingxituna01</Icon>
+		<Param1>180</Param1><!--持续时间-->
+		<Param2>180000</Param2><!--相当于多少秒的吐纳-->
+		<sParam1></sParam1><!--结束之后加的MODIFIER 这个效果要可以叠加-->
+		<SelectMode>Single</SelectMode>
+		<CheckTag>Practice</CheckTag>
+		<SelectTarget>Point|InLight|WorkPractice|Walkable</SelectTarget>
+		<ClassName>Magic_BodyJingxituna</ClassName>
+		<TargetDesc>选择一个进行吐纳的地点</TargetDesc>
+		<Ani>dazuo</Ani>
+	</Magic>	
+	
+	<Magic Name="xian_asd_Magic_Body_gushenti" Type="Class">
+		<DisplayName>古神体</DisplayName>
+		<Desc>不朽。</Desc>
+		<Icon>res\Sprs\ui\icon_jiasuxiaohua01</Icon>
+		<Param1>5</Param1><!--施法时间-->
+		<sParam1>xian_asd_Body_gushenti</sParam1><!--modifier-->
+		<SelectMode>None</SelectMode>
+		<ClassName>Magic_ModifierAddNormal</ClassName>
+		<TargetDesc></TargetDesc>
+		<Ani>shentong3</Ani>
+	</Magic>	
+	
+	<Magic Name="xian_asd_Magic_YuanLing" Type="Class">
+		<DisplayName>元灵补天诀</DisplayName>
+		<Desc>对秘宝胚胎使用,使其激活条件直接满足。</Desc>
+		<Icon>res\Sprs\ui\icon_youcui01</Icon>
+		<SelectMode>Single</SelectMode>
+		<TargetAni>dazuo</TargetAni>
+		<Param1>3</Param1> <!-- 读条时间 -->
+		<SelectTarget>Item</SelectTarget>
+		<ClassName>Magic_YuanLingBuTianJue</ClassName>
+		<TargetDesc>请选择一个法宝胚胎</TargetDesc>
+		<!-- <ItemCost>
+		    <li name="Item_SoulCrystalYuanLing" count="1"/>
+		</ItemCost> -->
+	</Magic>
+	
+	<Magic Name="xian_asd_YouTongLing_Item" Type="Class">
+		<DisplayName>玄魂造命</DisplayName>
+		<Desc>尝试为目标物品通灵。通灵结果需要一段时间才能出现。物品在通灵中时不可被再次通灵。施术者道行越高，物品被通灵次数越多，越容易通灵成功。</Desc>
+		<Icon>res\Sprs\ui\icon_youcui01</Icon>
+		<SelectMode>Single</SelectMode>
+		<TargetAni>dazuo</TargetAni>
+		<Param1>1</Param1><!-- 读条时间 -->
+		<SelectTarget>Item|NoTongLing</SelectTarget>
+		<ClassName>xian_asd_Magic_TongLing</ClassName>
+		<TargetDesc>请选择一个物品</TargetDesc>
+		<!-- <ItemCost>
+		    <li name="Item_SoulCrystalYou" count="7"/>
+		    <li name="Item_SoulCrystalLing" count="3"/>
+		    <li name="Item_SoulCrystalYuanLing" count="1"/>
+		</ItemCost> -->
+	</Magic>
+	
+	<Magic Name="xian_asd_LingTongLing_Building" Type="Class">
+		<DisplayName>命火筑灵</DisplayName>
+		<Desc>尝试使目标建筑通灵。通灵结果需要一段时间才能出现。建筑在通灵中时不可被再次通灵。施术者道行越高，建筑被通灵次数越多，越容易通灵成功。</Desc>
+		<Icon>res\Sprs\ui\icon_youcui01</Icon>
+		<SelectMode>Single</SelectMode>
+		<TargetAni>dazuo</TargetAni>
+		<Param1>1</Param1><!-- 读条时间 -->
+		<SelectTarget>Building|NoTongLing</SelectTarget>
+		<ClassName>xian_asd_Magic_TongLing</ClassName>
+		<TargetDesc>请选择一个建筑</TargetDesc>
+		<!-- <ItemCost>
+		    <li name="Item_SoulCrystalYuanLing" count="1"/>
+		</ItemCost> -->
+	</Magic>
+
+	<Magic Name="xian_asd_ZaoHuaSuTi" Type="Class">
+		<DisplayName>造化塑体</DisplayName>
+		<Desc>将目标年龄重塑为14岁的状态，并恢复损失的所有身体部件。如对精怪使用，则会为其塑造一具崭新的身体。</Desc>
+		<Icon>res\Sprs\ui\icon_youcui01</Icon>
+		<SelectMode>Single</SelectMode>
+		<TargetAni>dazuo</TargetAni>
+		<Param1>1</Param1><!-- 读条时间 -->
+		<SelectTarget>ZaoHuaThing</SelectTarget>
+		<ClassName>Magic_ZaoHuaSuTi</ClassName>
+		<TargetDesc>请选择一个目标</TargetDesc>
+		<!-- <ItemCost>
+		    <li name="Item_ZaoHuaYuZi" count="1"/>
+		</ItemCost> -->
+	</Magic>
+
+	<Magic Name="xian_asd_DianHua" Type="Class">
+		<DisplayName>造化气息</DisplayName>
+		<Desc>施展法术模拟天道的种种变化，使动物感受到造化的玄妙，促进其灵智的觉醒。</Desc>
+		<Icon>res\Sprs\ui\icon_youcui01</Icon>
+		<SelectMode>Single</SelectMode>
+		<TargetAni>dazuo</TargetAni>
+		<Param1>3</Param1> <!-- 读条时间 -->
+		<SelectTarget>Npc</SelectTarget>
+		<ClassName>Magic_ThinkableAnimalFrag</ClassName>
+		<MaxArea>64</MaxArea>
+		<TargetDesc>请选择一个目标</TargetDesc>
+		<CostLing>0</CostLing>
+		<UnLockThink>
+			<li>
+				<OpenMind>1</OpenMind>
+			</li>
+			<li>
+				<Frags>
+					<li Frag="Nature" />
+				</Frags>
+			</li>
+		</UnLockThink>
+	</Magic>
+	
+	<Magic Name="xian_asd_Magic_Angry" Type="Class">
+		<DisplayName>通心：愤恨</DisplayName>
+		<Desc>使用木属性灵气，使动物产生愤恨的情感，促进其灵智的觉醒。</Desc>
+		<Icon>res\Sprs\ui\icon_youcui01</Icon>
+		<SelectMode>Single</SelectMode>
+		<TargetAni>dazuo</TargetAni>
+		<Param1>3</Param1> <!-- 读条时间 -->
+		<SelectTarget>Npc</SelectTarget>
+		<ClassName>Magic_ThinkableAnimalFrag</ClassName>
+		<MaxArea>64</MaxArea>
+		<TargetDesc>请选择一个目标</TargetDesc>
+		<CostLing>0</CostLing>
+		<UnLockThink>
+			<li>
+				<OpenMind>1</OpenMind>
+			</li>
+			<li>
+				<Frags>
+					<li Frag="GreatlyAnger" />
+				</Frags>
+			</li>
+		</UnLockThink>
+	</Magic>
+	
+	<Magic Name="xian_asd_Magic_Happy" Type="Class">
+		<DisplayName>通心：喜乐</DisplayName>
+		<Desc>使用火属性灵气，使动物产生快乐的情感，促进其灵智的觉醒。</Desc>
+		<Icon>res\Sprs\ui\icon_youcui01</Icon>
+		<SelectMode>Single</SelectMode>
+		<TargetAni>dazuo</TargetAni>
+		<Param1>3</Param1> <!-- 读条时间 -->
+		<SelectTarget>Npc</SelectTarget>
+		<ClassName>Magic_ThinkableAnimalFrag</ClassName>
+		<MaxArea>64</MaxArea>
+		<TargetDesc>请选择一个目标</TargetDesc>
+		<CostLing>0</CostLing>
+		<UnLockThink>
+			<li>
+				<OpenMind>1</OpenMind>
+			</li>
+			<li>
+				<Frags>
+					<li Frag="GreatlyHappy" />
+				</Frags>
+			</li>
+		</UnLockThink>
+	</Magic>
+	
+	<Magic Name="xian_asd_Magic_Miss" Type="Class">
+		<DisplayName>通心：思念</DisplayName>
+		<Desc>使用土属性灵气，使动物产生思念的情感，促进其灵智的觉醒。</Desc>
+		<Icon>res\Sprs\ui\icon_youcui01</Icon>
+		<SelectMode>Single</SelectMode>
+		<TargetAni>dazuo</TargetAni>
+		<Param1>3</Param1> <!-- 读条时间 -->
+		<SelectTarget>Npc</SelectTarget>
+		<ClassName>Magic_ThinkableAnimalFrag</ClassName>
+		<MaxArea>64</MaxArea>
+		<TargetDesc>请选择一个目标</TargetDesc>
+		<CostLing>0</CostLing>
+		<UnLockThink>
+			<li>
+				<OpenMind>1</OpenMind>
+			</li>
+			<li>
+				<Frags>
+					<li Frag="GreatlyMiss" />
+				</Frags>
+			</li>
+		</UnLockThink>
+	</Magic>
+	
+	<Magic Name="xian_asd_Magic_Afraid" Type="Class">
+		<DisplayName>通心：惧怖</DisplayName>
+		<Desc>使用水属性灵气，使动物产生恐怖的情感，促进其灵智的觉醒。</Desc>
+		<Icon>res\Sprs\ui\icon_youcui01</Icon>
+		<SelectMode>Single</SelectMode>
+		<TargetAni>dazuo</TargetAni>
+		<Param1>3</Param1> <!-- 读条时间 -->
+		<SelectTarget>Npc</SelectTarget>
+		<ClassName>Magic_ThinkableAnimalFrag</ClassName>
+		<MaxArea>64</MaxArea>
+		<TargetDesc>请选择一个目标</TargetDesc>
+		<CostLing>0</CostLing>
+		<UnLockThink>
+			<li>
+				<OpenMind>1</OpenMind>
+			</li>
+			<li>
+				<Frags>
+					<li Frag="GreatlyFear" />
+				</Frags>
+			</li>
+		</UnLockThink>
+	</Magic>
+	
+	<Magic Name="xian_asd_Magic_Worry" Type="Class">
+		<DisplayName>通心：忧虑</DisplayName>
+		<Desc>使用金属性灵气，使动物产生忧虑的情感，促进其灵智的觉醒。</Desc>
+		<Icon>res\Sprs\ui\icon_youcui01</Icon>
+		<SelectMode>Single</SelectMode>
+		<TargetAni>dazuo</TargetAni>
+		<Param1>3</Param1> <!-- 读条时间 -->
+		<SelectTarget>Npc</SelectTarget>
+		<ClassName>Magic_ThinkableAnimalFrag</ClassName>
+		<MaxArea>64</MaxArea>
+		<TargetDesc>请选择一个目标</TargetDesc>
+		<CostLing>0</CostLing>
+		<UnLockThink>
+			<li>
+				<OpenMind>1</OpenMind>
+			</li>
+			<li>
+				<Frags>
+					<li Frag="GreatlyWorry" />
+				</Frags>
+			</li>
+		</UnLockThink>
+	</Magic>
+	
+	<Magic Name="xian_asd_SeachSoul">
+		<DisplayName>搜魂大法</DisplayName>
+		<Desc>对弥留中的角色使用，有一定的概率得到他的功法秘籍或者其他知识。在凶煞之地施展会提高获取信息的概率。</Desc>
+		<Icon>res\Sprs\ui\icon_souhun01</Icon>
+		<Kind>None</Kind>
+		<Param1>1</Param1><!--所需时间-->
+		<CostLing>0</CostLing>
+		<Penalty>0</Penalty>
+		<ScoreBase>0</ScoreBase>
+		<ScoreBad>0</ScoreBad>
+		<CheckFlag>FLAG_SeachSoul</CheckFlag>
+		<CMD>SeachSoul</CMD>
+		<SelectType>DieStay</SelectType>
+	</Magic>
+	
+	<Magic Name="xian_asd_jing_Plant" Type="Class">
+		<DisplayName>赐命</DisplayName>
+		<Desc>花树有命，草木无情。尝试唤醒其灵，通灵结果需要一段时间才能出现。植物在通灵中时不可被再次通灵。植物被通灵次数越多，越容易通灵成功。</Desc>
+		<Icon>res\Sprs\ui\icon_lingjshi01</Icon>
+		<Param1>1</Param1><!--消耗时间-->
+		<SelectMode>Single</SelectMode>
+		<SelectTarget>Plant|NoTongLing</SelectTarget>
+		<ClassName>xian_asd_Magic_TongLing</ClassName>
+		<TargetDesc>请选择一个植物</TargetDesc>
+		<TargetAni>dazuo</TargetAni>
+		<!-- <ItemCost>
+		    <li name="Item_God_ZhiNianJieJing" count="9"/>
+		    <li name="Item_SoulCrystalYuanLing" count="1"/>
+		</ItemCost> -->
+	</Magic>
+	
+	<Magic Name="xian_asd_Magic_Body_gushentuna" Type="Class">
+		<DisplayName>古神吐纳法</DisplayName>
+		<Desc>在目标地点吐纳。</Desc>
+		<Icon>res\Sprs\ui\icon_jingxituna01</Icon>
+		<Param1>150</Param1><!--持续时间-->
+		<sParam1></sParam1>
+		<SelectMode>Single</SelectMode>
+		<CheckTag>Practice</CheckTag>
+		<SelectTarget>Point|InLight|WorkPractice|Walkable</SelectTarget>
+		<ClassName>xian_asd_Magic_Body_tuna</ClassName>
+		<TargetDesc>选择一个进行吐纳的地点</TargetDesc>
+		<Ani>dazuo</Ani>
+	</Magic>
+</List></Magics>

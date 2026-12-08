@@ -1,0 +1,48 @@
+﻿<Weathers><List>
+	<Weather Name="xian_asd_xinqing">
+		<DisplayName>灵气爆发</DisplayName>
+		<StoryDesc>灵气爆发999999</StoryDesc>
+		<Icon>res/Sprs/ui/icon_qingtian01</Icon>
+		<Kind>Type4</Kind>
+		<ClassName></ClassName>
+		<Modifier>Weather_LingUpWave</Modifier>
+		<DurationMin>10</DurationMin>
+		<DurationMax>100</DurationMax>
+		<Mod>Effect/System/Xianhe</Mod>
+		<SunColor>001D29FF</SunColor>
+		<Thunder>0</Thunder>
+		<ShowKind>None</ShowKind>
+		<ShowWeight>0</ShowWeight>
+		<Season>
+			<li>Spring</li>
+			<li>Summer</li>
+			<li>Autumn</li>
+			<li>Winter</li>
+		</Season>	
+		<MapEffect>
+			<li Name="LingAddtionAddV" Value="999999"/>
+		</MapEffect>
+	</Weather>
+	
+	<Weather Name="xian_asd_xiantianlinglushu">
+		<DisplayName>灵露</DisplayName>
+		<StoryDesc>灵露500</StoryDesc>
+		<Icon>res/Sprs/ui/icon_kujie01</Icon>
+		<ClassName></ClassName>
+		<Modifier></Modifier>
+		<DurationMin>1</DurationMin>
+		<DurationMax>2</DurationMax>
+		<Thunder>0</Thunder>
+		<ShowKind>None</ShowKind>
+		<ShowWeight>0</ShowWeight>
+		<Season>
+			<li>Spring</li>
+			<li>Summer</li>
+			<li>Autumn</li>
+			<li>Winter</li>
+		</Season>
+		<MapEffect>
+			<li Name="LingAddtionAddV" Value="500"/>
+		</MapEffect>
+	</Weather>
+</List></Weathers>

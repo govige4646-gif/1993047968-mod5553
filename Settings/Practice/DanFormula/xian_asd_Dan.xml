@@ -1,0 +1,17 @@
+﻿<DanFormulas><List>
+	<Dan Name="xian_asd_hyd">
+		<Normal>1</Normal>
+		<ItemName>xian_asd_hyd</ItemName>
+		<Level>5</Level>
+		<SuccessRate>1</SuccessRate>
+		<Count>10</Count>
+	</Dan>
+	
+	<Dan Name="xian_asd_liandan_chengxiandan">
+		<Normal>1</Normal>
+		<ItemName>xian_asd_dan_chengxiandan</ItemName>
+		<Level>20</Level>
+		<SuccessRate>1</SuccessRate>
+		<Count>1</Count>
+	</Dan>
+</List></DanFormulas>

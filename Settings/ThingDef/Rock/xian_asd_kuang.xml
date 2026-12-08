@@ -1,0 +1,40 @@
+<ThingDefs><List>
+<ThingDef Type="Plant" Name="xian_asd_lingshikuang" Parent="MetalBase">
+	<ThingName>九天玄铁矿脉</ThingName>
+	<Desc>富含矿脉的山体。</Desc>
+	<TileID>-4</TileID>
+	<Harvest>
+		<DropWork>90</DropWork>
+		<DropItems>
+			<li>
+				<ThingDef>xian_asd_jtxt</ThingDef>
+				<Count>1</Count>
+				<Rate>1</Rate>
+			</li>
+			<li>
+				<ThingDef>Item_StoneBox2</ThingDef>
+				<Count>1</Count>
+				<Rate>0.5</Rate>
+			</li>
+		</DropItems>
+	</Harvest>
+	<Element>
+		<Kind>Jin</Kind>
+		<Value>2</Value>
+		<Radius>2</Radius>
+		<Failing>1</Failing>
+		<FailRadius>1</FailRadius>
+	</Element>
+	<Ling>
+		<AddionLing>0</AddionLing>
+		<AddionRadius>1</AddionRadius>
+		<AddionFailing>0</AddionFailing>
+		<AddionFailRadius>0</AddionFailRadius>
+		
+		<Attenuation>0.25</Attenuation>
+		<Absorption>0.8</Absorption>
+		<Accommodate>8</Accommodate>
+	</Ling>
+</ThingDef>
+
+</List></ThingDefs>

@@ -1,0 +1,32 @@
+﻿<Spells><List>			
+	<Spell Name="xian_Spell_yitian">
+		<DisplayName>倚天符</DisplayName>
+		<Desc>提高采掘耐温灵气生命</Desc>
+		<Template>Spell/main_texture_qingshen01</Template>
+		<Effects>
+			<li Name="MiningSpeed" AddP="1.5"/>
+			<li Name="ToleranceTMin" AddV="-99"/>
+			<li Name="ToleranceTMax" AddV="99"/>
+			<li Name="NpcLingMaxValue" AddV="10000"/>
+		</Effects>
+	</Spell>	
+	
+	<Spell Name="xian_asd_Spell_dun">
+		<DisplayName>盾符</DisplayName>
+		<Desc>护盾1000</Desc>
+		<Template>Spell/main_texture_qingshen01</Template>
+		<Effects>
+			<li Name="NpcFight_ShieldConversionRate" AddV="2"/>
+		</Effects>
+	</Spell>
+
+	<Spell Name="xian_asd_Spell_zf">
+		<DisplayName>阵法符</DisplayName>
+		<Desc>阵法50</Desc>
+		<Template>Spell/main_texture_qingshen01</Template>
+		<Effects>
+			<li Name="NpcFight_ZhenKeyPointNum" AddV="5"/>
+			<li Name="NpcFight_ZhenEnginePower" AddV="5"/>
+		</Effects>
+	</Spell>
+</List></Spells>

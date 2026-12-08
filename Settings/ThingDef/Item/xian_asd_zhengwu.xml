@@ -1,0 +1,50 @@
+<ThingDefs><List>
+	<ThingDef Type="Item" Name="xian_asd_FengShuiItem_jinshen" Parent="FengShuiItemBase">
+		<ThingName>仙·金身</ThingName>
+		<Desc>仙界气息</Desc>
+		<TexPath>Spr\Object\zhengwu\xian_asd_shilong.png</TexPath>
+		<TexScale>1</TexScale>
+		<KeepModelColor>1</KeepModelColor>
+		<Rate>12</Rate>
+		<Beauty>15</Beauty>
+		<ElementKind>Jin</ElementKind>
+		<BindWeather>ZuShiBiHu</BindWeather>
+		<Item Lable="TreasureFabao">
+			<FuelMultiplier>1</FuelMultiplier>
+			<FabaoSuffix>金身</FabaoSuffix>
+			<PhysicalLables>
+				<li>Light1</li>
+				<li>Hard2</li>
+				<li>Smooth2</li>
+			</PhysicalLables>
+			<Fengshui>
+				<AddV>5000</AddV>
+				<ElementKind>None</ElementKind>
+				<ElementPower>0</ElementPower>
+				<RoomKind>None</RoomKind>
+				<RoomLevel>0</RoomLevel>
+				<Localtion>None</Localtion>
+				<Specials>
+					<li>83</li>
+				</Specials>
+				<Modifiers>
+					<li>xian_asd_SP_zhenwu_1</li>
+				</Modifiers>
+			</Fengshui>	
+			<NotRandom>1</NotRandom>
+		</Item>
+		<Ling>
+			<LingNum>100000</LingNum>
+		</Ling>
+		<Light>
+			<Value>10</Value>
+			<Failing>0</Failing>
+			<FailRadius>2</FailRadius>
+			<Radius>5</Radius>
+			<Color>EE0000</Color>
+		</Light>
+        <!-- <StoryBnts>
+            <li Name="重炼法宝" Desc="选择目标" Appoint="3" Script="world:EnterUILuaMode('xianasdhuiyincailiao',bind)" Cost="1" Icon="res/Sprs/ui/icon_hand"/>
+        </StoryBnts> -->
+	</ThingDef>
+</List></ThingDefs>

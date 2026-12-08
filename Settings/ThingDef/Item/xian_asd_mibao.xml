@@ -1,0 +1,104 @@
+<ThingDefs><List>
+<ThingDef Type="Item" Name="xian_asd_MiBao_zaohuayudie" Parent="MiBaoBase">
+	<ThingName>造化玉蝶</ThingName>
+	<TexPath>Spr/Object/xian_asd_peitai.png</TexPath>	
+	<FabaoTexPath>Spr/Object/xian_asd_hunzhu.png</FabaoTexPath>	
+	<Desc>鸿蒙至宝\n[img]Spr\Object\xian_asd_hunzhu.png[/img]</Desc>
+	<ElementKind>None</ElementKind>
+	<Item Kind="Equipment">
+		<PhysicalLables>
+			<li>xian_asd_hz</li>
+		</PhysicalLables>
+		<BeMade>
+			<CostItems>
+				<Item name = "xian_asd_hds" count = "1"/>
+				<Item name = "Item_LingCrystal" count = "36"/>
+			</CostItems>
+		</BeMade> 
+		<Fabao>
+		    <ActiveCondition>
+				<Condition eventid = "Other" des = "以精血喂养宝物1次" needcount = "1"/>
+			</ActiveCondition>
+			<SpecialAbility>
+				<Ability Kind="Sync_AddEquptData" sParam1="LingAbsorbSpeed" fParam2="1000000.0" nParam1="1" Desc="灵气恢复加成1000000。"/>
+				<Ability Kind="CantAttack" Desc="环绕周身不会主动进攻，专注防御。"/>
+			</SpecialAbility>
+		</Fabao>
+		<UseLua>GameMain:GetMod('_FabaoHelper'):FeedSelf()</UseLua>
+	</Item>
+	<Element>
+		<Kind>None</Kind>
+	</Element>
+</ThingDef>
+
+<ThingDef Type="Item" Name="xian_asd_MiBao_xiaolingdang" Parent="MiBaoBase">
+	<ThingName>小铃铛</ThingName>
+	<TexPath>Spr/Object/xian_asd_xiaolingdang.png</TexPath>	
+	<FabaoTexPath>Spr/Object/xian_asd_xiaolingdang.png</FabaoTexPath>	
+	<Desc>法宝\n[img]Spr/Object/xian_asd_xiaolingdang.png[/img]</Desc>
+	<ElementKind>None</ElementKind>
+	<Item Kind="Equipment">
+		<PhysicalLables>
+			<li>xian_asd_xld</li>
+		</PhysicalLables>
+		<BeMade>
+			<StuffCategories>
+				<Stuff name = "Metal"/>
+			</StuffCategories>
+			<CostItems>
+				<Item name = "xian_asd_jtxt" count = "15"/>
+			</CostItems>
+			<CostStuffCount>100</CostStuffCount>
+		</BeMade> 
+		<Fabao>
+			<ActiveCondition>
+				<Condition eventid = "Trance" des = "携带胚胎入定36年" needcount = "36"/>
+			</ActiveCondition>
+			<SpecialAbility>
+				<Ability Kind="HitCountAddDamage" nParam1="1" sParam1="TheWholeBody" sParam2="FivePoison" Desc="每1次攻击修行者本体，会穿透护盾造成额外伤害。"/>
+				<Ability Kind="HitSameFabaoAndEffect" nParam1="1" nParam2="1" Desc="每攻击同一个法宝1次，可使其失效，持续时间与其品阶有关。"/>
+				<Ability Kind="HitAddRecovery" fParam1="100" Desc="造成伤害的10000%会补充为法宝自身的灵气。"/>
+				<Ability Kind="Sync_AddEquptData" sParam1="NpcFight_FabaoPowerAddP" fParam2="100.0" nParam1="1" Desc="提高法宝威力加成10000。"/>
+			</SpecialAbility>
+		</Fabao>
+	</Item>
+	<Element>
+		<Kind>None</Kind>
+	</Element>
+</ThingDef>
+
+<ThingDef Type="Item" Name="xian_asd_MiBao_zhanyaojian" Parent="MiBaoBase">
+	<ThingName>斩妖剑</ThingName>
+	<TexPath>Spr/Object/wuping/xian_asd_jianleitietu.png</TexPath>	
+	<FabaoTexPath>Spr/Object/wuping/xian_asd_jianleitietu.png</FabaoTexPath>	
+	<Desc>法宝\n[img]Spr/Object/wuping/xian_asd_jianleitietu.png[/img]</Desc>
+	<ElementKind>Jin</ElementKind>
+	<Item Kind="Equipment">
+		<PhysicalLables>
+			<li>xian_asd_zhanyaojian</li>
+		</PhysicalLables>
+		<BeMade>
+			<StuffCategories>
+				<Stuff name = "LingStone"/>
+			</StuffCategories>
+			<CostItems>
+				<Item name = "xian_asd_jtxt" count = "1"/>
+				<Item name = "xian_asd_id_yaodan" count = "1"/>
+			</CostItems>
+			<CostStuffCount>100</CostStuffCount>
+		</BeMade> 
+		<Fabao>
+			<ActiveCondition>
+				<Condition eventid = "Other" des = "以精血喂养宝物1次" needcount = "1"/>
+			</ActiveCondition>
+			<SpecialAbility>
+				<Ability Kind="HitAddRecovery" fParam1="1000" Desc="造成伤害的100000%会补充为法宝自身的灵气。"/>
+				<Ability Kind="Sync_AddEquptData" sParam1="NpcFight_FabaoPowerAddP" fParam2="10000.0" nParam1="1" Desc="提高法宝威力加成1000000。"/>
+			</SpecialAbility>
+		</Fabao>
+	</Item>
+	<Element>
+		<Kind>Jin</Kind>
+	</Element>
+</ThingDef>
+</List></ThingDefs>

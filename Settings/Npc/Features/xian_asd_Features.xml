@@ -1,0 +1,53 @@
+﻿<FeatureDefs><List>
+	<Feature Name="xian_yitian" Type="Normal">
+		<DisplayName>鬼仙</DisplayName>
+		<Desc>鬼仙。</Desc>
+		<HideInUI>-1</HideInUI>
+		<ModifierDef>
+			<Properties>
+				<li Name="ComfyTMin" AddV="-999"/><!--最低舒适温度-->
+				<li Name="ComfyTMax" AddV="999"/><!--最高舒适温度-->
+				<li Name="ToleranceTMin" AddV="-999"/><!--最低极限温度-->
+				<li Name="ToleranceTMax" AddV="999"/><!--最高极限温度-->
+				<li Name="BasepracticeSpeedCoefficient" AddP="100"/><!--筑基加速加成-->
+				<li Name="DanMake_Speed" AddP="1000.0"/>
+				<li Name="DanMake_SuccessRate" AddP="1000.0"/>
+				<li Name="FabaoMake_SpeedAddV" AddV="10000"/>
+			</Properties>
+		</ModifierDef>
+	</Feature>
+	
+	<Feature Name="xian_wuxing" Type="Normal">
+		<DisplayName>无心</DisplayName>
+		<Desc></Desc>
+		<HideInUI>-1</HideInUI>
+		<ModifierDef>
+			<BaseFive>10,10,10,10,10</BaseFive>
+			<Skills>
+				<li Name="SocialContact" Level="50"/>
+				<li Name="FightSkill" Level="50"/>
+				<li Name="Barrier" Level="50"/>
+				<li Name="Medicine" Level="50"/>
+				<li Name="DanQi" Level="50"/>
+				<li Name="Manual" Level="50"/>
+				<li Name="Medicine" Level="50"/>
+				<li Name="Cooking" Level="50"/>
+				<li Name="Building" Level="50"/>
+				<li Name="Farming" Level="50"/>
+				<li Name="Mining" Level="50"/>
+				<li Name="Art" Level="50"/>
+				<li Name="Qi" Level="50"/>
+				<li Name="Fabao" Level="50"/>
+				<li Name="Zhen" Level="50"/>
+			</Skills>
+			<Properties>
+				<li Name="ComfyTMin" AddV="-999"/><!--最低舒适温度-->
+				<li Name="ComfyTMax" AddV="999"/><!--最高舒适温度-->
+				<li Name="ToleranceTMin" AddV="-999"/><!--最低极限温度-->
+				<li Name="ToleranceTMax" AddV="999"/><!--最高极限温度-->
+				<li Name="MindStateBaseValue" AddV="100.0"/>
+				<li Name="PotentialOfBasepracticeAddValue" AddV="500"/>
+			</Properties>
+		</ModifierDef>
+	</Feature>
+</List></FeatureDefs>

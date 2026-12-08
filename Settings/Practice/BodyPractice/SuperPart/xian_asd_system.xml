@@ -1,0 +1,768 @@
+<BPSuperPartDefs><List>
+	<Def Name="LostPart"><!--失落之物-->
+		<Prefix>失落之物</Prefix>
+		<Suffix></Suffix>
+		<Desc>失落之物</Desc>
+		<Levels>
+			<li></li>
+			<li></li>
+			<li></li>
+			<li></li>
+			<li></li>
+			<li></li>
+			<li></li>
+			<li></li>
+			<li></li>
+			<li></li>
+			<li></li>
+			<li></li>
+			<li></li>
+			<li></li>
+			<li></li>
+			<li></li>
+			<li></li>
+			<li></li>
+			<li></li>
+			<li></li>
+			<li></li>
+			<li></li>
+		</Levels>
+	</Def>
+	<Def Name="_SYS_CORE_"><!--核心秘体 包含所有部件 这个由程序处理-->
+		<Prefix>身躯</Prefix>
+		<Suffix></Suffix>
+		<Desc>身躯</Desc>	
+	</Def>
+	
+	<Def Name="SuperPart_asd_Atk_55">
+		<Prefix>古神</Prefix>
+		<Suffix>一指</Suffix>
+		<Desc>古神轻轻一指</Desc>
+		<EquptAdvise>Attack</EquptAdvise>
+		<AtkAni>TXzuochongquan</AtkAni>
+		<DefAni>TXshoubufangyu</DefAni>
+		<AtkEffect>Effect/gsq/Prefab/tixiu/fx_zhiquan01</AtkEffect>
+		<DefEffect>Effect/gsq/Prefab/tixiu/fx_FYshou01</DefEffect>
+		<Parts>	
+			<li Name="LeftScapula">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			<li Name="RightScapula">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			
+			<li Name="LeftThighbone">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			<li Name="RightThighbone">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>
+		</Parts>
+		<Levels>
+			<li>
+				<Title>一星</Title>
+				<Desc>从根本上提高秘体威力，提高秘体法宝镇压几率，提高秘体攻击命中率，提高秘体性能</Desc>
+				<Modifier></Modifier>
+				<SuperPartProperties>
+					<li Name="AtkPower" BAddV="100000"/>
+					<li Name="DefPower" BAddV="100"/>
+					<li Name="AtkRate" AddV="0.1"/>
+					<li Name="DefRate" AddV="0.1"/>
+					<li Name="ArmorPenetration" AddV="0.1"/>
+					<li Name="CatchFabao" AddV="0.1"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>二星</Title>
+				<Desc>从根本上提高秘体威力，提高秘体法宝镇压几率，提高秘体攻击命中率，提高秘体性能</Desc>
+				<Modifier></Modifier>
+				<SuperPartProperties>
+					<li Name="AtkPower" BAddV="200000"/>
+					<li Name="DefPower" BAddV="200"/>
+					<li Name="AtkRate" AddV="0.2"/>
+					<li Name="DefRate" AddV="0.2"/>
+					<li Name="ArmorPenetration" AddV="0.2"/>
+					<li Name="CatchFabao" AddV="0.2"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>三星</Title>
+				<Desc>从根本上提高秘体威力，提高秘体法宝镇压几率，提高秘体攻击命中率，提高秘体性能</Desc>
+				<Modifier></Modifier>
+				<SuperPartProperties>
+					<li Name="AtkPower" BAddV="300000"/>
+					<li Name="DefPower" BAddV="300"/>
+					<li Name="AtkRate" AddV="0.3"/>
+					<li Name="DefRate" AddV="0.3"/>
+					<li Name="ArmorPenetration" AddV="0.3"/>
+					<li Name="CatchFabao" AddV="0.3"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>四星</Title>
+				<Desc>从根本上提高秘体威力，提高秘体法宝镇压几率，提高秘体攻击命中率，提高秘体性能</Desc>
+				<Modifier></Modifier>
+				<SuperPartProperties>
+					<li Name="AtkPower" BAddV="400000"/>
+					<li Name="DefPower" BAddV="400"/>
+					<li Name="AtkRate" AddV="0.4"/>
+					<li Name="DefRate" AddV="0.4"/>
+					<li Name="ArmorPenetration" AddV="0.4"/>
+					<li Name="CatchFabao" AddV="0.4"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>五星</Title>
+				<Desc>从根本上提高秘体威力，提高秘体法宝镇压几率，提高秘体攻击命中率，提高秘体性能</Desc>
+				<Modifier></Modifier>
+				<SuperPartProperties>
+					<li Name="AtkPower" BAddV="500000"/>
+					<li Name="DefPower" BAddV="500"/>
+					<li Name="AtkRate" AddV="0.5"/>
+					<li Name="DefRate" AddV="0.5"/>
+					<li Name="ArmorPenetration" AddV="0.5"/>
+					<li Name="CatchFabao" AddV="0.5"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>六星</Title>
+				<Desc>从根本上提高秘体威力，提高秘体法宝镇压几率，提高秘体攻击命中率，提高秘体性能</Desc>
+				<Modifier></Modifier>
+				<SuperPartProperties>
+					<li Name="AtkPower" BAddV="600000"/>
+					<li Name="DefPower" BAddV="600"/>
+					<li Name="AtkRate" AddV="0.6"/>
+					<li Name="DefRate" AddV="0.6"/>
+					<li Name="ArmorPenetration" AddV="0.6"/>
+					<li Name="CatchFabao" AddV="0.6"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>七星</Title>
+				<Desc>从根本上提高秘体威力，提高秘体法宝镇压几率，提高秘体攻击命中率，提高秘体性能</Desc>
+				<Modifier></Modifier>
+				<SuperPartProperties>
+					<li Name="AtkPower" BAddV="700000"/>
+					<li Name="DefPower" BAddV="700"/>
+					<li Name="AtkRate" AddV="0.7"/>
+					<li Name="DefRate" AddV="0.7"/>
+					<li Name="ArmorPenetration" AddV="0.7"/>
+					<li Name="CatchFabao" AddV="0.7"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>八星</Title>
+				<Desc>从根本上提高秘体威力，提高秘体法宝镇压几率，提高秘体攻击命中率，提高秘体性能</Desc>
+				<Modifier></Modifier>
+				<SuperPartProperties>
+					<li Name="AtkPower" BAddV="800000"/>
+					<li Name="DefPower" BAddV="800"/>
+					<li Name="AtkRate" AddV="0.8"/>
+					<li Name="DefRate" AddV="0.8"/>
+					<li Name="ArmorPenetration" AddV="0.8"/>
+					<li Name="CatchFabao" AddV="0.8"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>九星</Title>
+				<Desc>从根本上提高秘体威力，提高秘体法宝镇压几率，提高秘体攻击命中率，提高秘体性能</Desc>
+				<Modifier></Modifier>
+				<SuperPartProperties>
+					<li Name="AtkPower" BAddV="900000"/>
+					<li Name="DefPower" BAddV="900"/>
+					<li Name="AtkRate" AddV="0.9"/>
+					<li Name="DefRate" AddV="0.9"/>
+					<li Name="ArmorPenetration" AddV="0.9"/>
+					<li Name="CatchFabao" AddV="0.9"/>
+				</SuperPartProperties>
+			</li>
+		</Levels>
+	</Def>
+    
+    <Def Name="SuperPart_asd_55">
+		<Prefix>古神</Prefix>
+		<Suffix>之力</Suffix>
+		<Desc>古神。</Desc>
+		<EquptAdvise>Effect</EquptAdvise>
+		<AtkAni></AtkAni>
+		<DefAni></DefAni>
+		<AtkEffect></AtkEffect>
+		<DefEffect></DefEffect>
+		<Parts>	
+			<li Name="Brain">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+            <li Name="HeadFlesh">
+                <Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+            </li>
+		</Parts>
+		
+		<Levels>
+			<li>
+				<Title>一星</Title>
+				<Desc>提高秘体性能效果</Desc>
+				<Modifier>Modifier_SuperPart_asd_55_LV1</Modifier>
+				<SuperPartProperties>
+					
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>二星</Title>
+				<Desc>提高秘体性能效果</Desc>
+				<Modifier>Modifier_SuperPart_asd_55_LV2</Modifier>
+				<SuperPartProperties>
+					
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>三星</Title>
+				<Desc>提高秘体性能效果</Desc>
+				<Modifier>Modifier_SuperPart_asd_55_LV3</Modifier>
+				<SuperPartProperties>
+					
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>四星</Title>
+				<Desc>提高秘体性能效果</Desc>
+				<Modifier>Modifier_SuperPart_asd_55_LV4</Modifier>
+				<SuperPartProperties>
+					
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>五星</Title>
+				<Desc>提高秘体性能效果</Desc>
+				<Modifier>Modifier_SuperPart_asd_55_LV5</Modifier>
+				<SuperPartProperties>
+					
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>六星</Title>
+				<Desc>提高秘体性能效果</Desc>
+				<Modifier>Modifier_SuperPart_asd_55_LV6</Modifier>
+				<SuperPartProperties>
+					
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>七星</Title>
+				<Desc>提高秘体性能效果</Desc>
+				<Modifier>Modifier_SuperPart_asd_55_LV7</Modifier>
+				<SuperPartProperties>
+					
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>八星</Title>
+				<Desc>提高秘体性能效果</Desc>
+				<Modifier>Modifier_SuperPart_asd_55_LV8</Modifier>
+				<SuperPartProperties>
+					
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>九星</Title>
+				<Desc>提高秘体性能效果</Desc>
+				<Modifier>Modifier_SuperPart_asd_55_LV9</Modifier>
+				<SuperPartProperties>
+					
+				</SuperPartProperties>
+			</li>
+		</Levels>
+	</Def>	
+	
+	<Def Name="SuperPart_asd_Def_55">
+		<Prefix>古神</Prefix>
+		<Suffix>体</Suffix>
+		<Desc>古道。</Desc>
+		<EquptAdvise>Defense</EquptAdvise>
+		<AtkAni>TXtieshankao</AtkAni>
+		<DefAni>TXshenqufangyu</DefAni>
+		<AtkEffect>Effect/gsq/Prefab/tixiu/fx_guike01</AtkEffect>
+		<DefEffect>Effect/gsq/Prefab/tixiu/fx_FYguike01</DefEffect>
+		<Parts>	
+			<li Name="Heart">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			<li Name="Liver">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			
+			<li Name="Spleen">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			<li Name="Lung">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			
+			<li Name="Kidney">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			<li Name="Stomach">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			<li Name="LeftMetatarsus">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			<li Name="LeftFoot">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			
+			<li Name="RightMetatarsus">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			<li Name="RightFoot">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>
+			<li Name="Dorsum">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			<li Name="Loin">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			
+			<li Name="Chest">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			<li Name="Belly">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			
+			<li Name="LeftRibs1">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			<li Name="RightRibs1">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>
+			<li Name="LeftMetacarpal">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			<li Name="LeftHand">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>
+			<li Name="LeftThumb">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			<li Name="LeftForeFinger">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			<li Name="LeftMiddleFinger">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			<li Name="LeftRingFinger">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			<li Name="LeftLittleFinger">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>
+			<li Name="RightMetacarpal">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			<li Name="RightHand">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>
+			<li Name="RightThumb">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			<li Name="RightForeFinger">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			<li Name="RightMiddleFinger">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			<li Name="RightRingFinger">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			<li Name="RightLittleFinger">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>
+			<li Name="LeftScapula">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			<li Name="LeftShoulder">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			
+			<li Name="LeftHumerus">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			<li Name="LeftPostbrachium">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			
+			<li Name="LeftRadiusAndUlna">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			<li Name="LeftForearm">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>
+			<li Name="RightScapula">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			<li Name="RightShoulder">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			
+			<li Name="RightHumerus">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			<li Name="RightPostbrachium">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			
+			<li Name="RightRadiusAndUlna">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			<li Name="RightForearm">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>
+			<li Name="Spine">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>
+			<li Name="Intestines">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>
+			<!-- <li Name="Genitals">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li> -->
+			<li Name="LeftEye">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>	
+			<li Name="RightEye">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>
+			<li Name="Pelvis">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>
+			<li Name="Skull">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>
+			<li Name="LeftEar">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>
+			<li Name="RightEar">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>
+			<li Name="Nose">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>
+			<li Name="Mouth">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>
+			<li Name="Throat">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>
+			<li Name="Face">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>
+			<li Name="Hips">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>
+			<li Name="LeftThigh">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>
+			<li Name="LeftTibia">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>
+			<li Name="LeftCrus">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>
+			<li Name="LeftThighbone">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>
+			<li Name="RightThighbone">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>
+			<li Name="RightThigh">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>
+			<li Name="RightTibia">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>
+			<li Name="RightCrus">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>
+			<li Name="HeadFlesh">
+                <Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+            </li>
+			<li Name="Brain">
+				<Labels>
+					<li Name="QuenchingLabel_Lv4_asd_gushen" Levels="0,222,333,444,555,666,777,888,999"/>
+				</Labels>
+			</li>
+		</Parts>
+		
+		<Levels>
+			<li>
+				<Title>一星</Title>
+				<Desc>从根本上中量提高此秘体坚韧</Desc>
+				<Modifier></Modifier>
+				<SuperPartProperties>
+					<li Name="AtkPower" BAddV="10000"/>
+					<li Name="DefPower" BAddV="10000000"/>
+					<li Name="AtkRate" BAddV="0.0009"/>
+					<li Name="DefRate" BAddV="0.0009"/>
+					<li Name="ArmorPenetration" AddP="1.1"/>
+					<li Name="CatchFabao" AddP="1.1"/>
+					<li Name="RecoverQi" AddV="1"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>二星</Title>
+				<Desc>中量提高此秘体防御成功率，从根本上大量提高此秘体坚韧</Desc>
+				<Modifier></Modifier>
+				<SuperPartProperties>
+					<li Name="AtkPower" BAddV="20000"/>
+					<li Name="DefPower" BAddV="20000000"/>
+					<li Name="AtkRate" BAddV="0.0009"/>
+					<li Name="DefRate" BAddV="0.0009"/>
+					<li Name="ArmorPenetration" AddP="1.1"/>
+					<li Name="CatchFabao" AddP="1.1"/>
+					<li Name="RecoverQi" AddV="1"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>三星</Title>
+				<Desc>从根本上大量提高此秘体坚韧</Desc>
+				<Modifier></Modifier>
+				<SuperPartProperties>
+					<li Name="AtkPower" BAddV="30000"/>
+					<li Name="DefPower" BAddV="30000000"/>
+					<li Name="AtkRate" BAddV="0.0009"/>
+					<li Name="DefRate" BAddV="0.0009"/>
+					<li Name="ArmorPenetration" AddP="1.1"/>
+					<li Name="CatchFabao" AddP="1.1"/>
+					<li Name="RecoverQi" AddV="1"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>四星</Title>
+				<Desc>从根本上大量提高此秘体坚韧</Desc>
+				<Modifier></Modifier>
+				<SuperPartProperties>
+					<li Name="AtkPower" BAddV="40000"/>
+					<li Name="DefPower" BAddV="40000000"/>
+					<li Name="AtkRate" BAddV="0.0009"/>
+					<li Name="DefRate" BAddV="0.0009"/>
+					<li Name="ArmorPenetration" AddP="1.1"/>
+					<li Name="CatchFabao" AddP="1.1"/>
+					<li Name="RecoverQi" AddV="1"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>五星</Title>
+				<Desc>从根本上大量提高此秘体坚韧</Desc>
+				<Modifier></Modifier>
+				<SuperPartProperties>
+					<li Name="AtkPower" BAddV="50000"/>
+					<li Name="DefPower" BAddV="50000000"/>
+					<li Name="AtkRate" BAddV="0.0009"/>
+					<li Name="DefRate" BAddV="0.0009"/>
+					<li Name="ArmorPenetration" AddP="1.1"/>
+					<li Name="CatchFabao" AddP="1.1"/>
+					<li Name="RecoverQi" AddV="1"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>六星</Title>
+				<Desc>从根本上大量提高此秘体坚韧</Desc>
+				<Modifier></Modifier>
+				<SuperPartProperties>
+					<li Name="AtkPower" BAddV="60000"/>
+					<li Name="DefPower" BAddV="60000000"/>
+					<li Name="AtkRate" BAddV="0.0009"/>
+					<li Name="DefRate" BAddV="0.0009"/>
+					<li Name="ArmorPenetration" AddP="1.1"/>
+					<li Name="CatchFabao" AddP="1.1"/>
+					<li Name="RecoverQi" AddV="1"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>七星</Title>
+				<Desc>从根本上大量提高此秘体坚韧</Desc>
+				<Modifier></Modifier>
+				<SuperPartProperties>
+					<li Name="AtkPower" BAddV="70000"/>
+					<li Name="DefPower" BAddV="70000000"/>
+					<li Name="AtkRate" BAddV="0.0009"/>
+					<li Name="DefRate" BAddV="0.0009"/>
+					<li Name="ArmorPenetration" AddP="1.1"/>
+					<li Name="CatchFabao" AddP="1.1"/>
+					<li Name="RecoverQi" AddV="1"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>八星</Title>
+				<Desc>从根本上大量提高此秘体坚韧</Desc>
+				<Modifier></Modifier>
+				<SuperPartProperties>
+					<li Name="AtkPower" BAddV="80000"/>
+					<li Name="DefPower" BAddV="80000000"/>
+					<li Name="AtkRate" BAddV="0.0009"/>
+					<li Name="DefRate" BAddV="0.0009"/>
+					<li Name="ArmorPenetration" AddP="1.1"/>
+					<li Name="CatchFabao" AddP="1.1"/>
+					<li Name="RecoverQi" AddV="1"/>
+				</SuperPartProperties>
+			</li>
+			<li>
+				<Title>九星</Title>
+				<Desc>从根本上大量提高此秘体坚韧</Desc>
+				<Modifier></Modifier>
+				<SuperPartProperties>
+					<li Name="AtkPower" BAddV="90000"/>
+					<li Name="DefPower" BAddV="900000000"/>
+					<li Name="AtkRate" BAddV="0.0009"/>
+					<li Name="DefRate" BAddV="0.0009"/>
+					<li Name="ArmorPenetration" AddP="1.1"/>
+					<li Name="CatchFabao" AddP="1.1"/>
+					<li Name="RecoverQi" AddV="1"/>
+				</SuperPartProperties>
+			</li>
+		</Levels>
+	</Def>
+</List></BPSuperPartDefs>

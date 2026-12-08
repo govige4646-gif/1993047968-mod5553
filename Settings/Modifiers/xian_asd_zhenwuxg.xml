@@ -1,0 +1,20 @@
+<ModifierDefs><List>
+	<Modifier Name="xian_asd_SP_zhenwu_1" Type="New">
+		<DisplayName>金身</DisplayName>
+		<MaxStack>1</MaxStack>
+		<Desc>需求加满.</Desc>
+		<Duration>-1</Duration>
+		<Display>1</Display>
+		<Sync>1</Sync>
+		<ClassName>Modifier_Zhenwu</ClassName>
+		<LuaClassName>xianasdjinshen</LuaClassName>
+		<Properties>
+			<li Name="PracticeFoodConsumeConstant" AddV="-10"/>
+			<li Name="RecoveryPower" AddV="999.0"/>
+			<li Name="MagicDamageRecoveryPowerAddV" AddV="500000.0"/>
+			<li Name="ToleranceTMin" AddV="-999"/>
+			<li Name="ToleranceTMax" AddV="999"/>
+			<li Name="LingAbsorbSpeed" AddP="100000000.0"/>
+		</Properties>
+	</Modifier>
+</List></ModifierDefs>

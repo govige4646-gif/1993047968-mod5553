@@ -1,0 +1,161 @@
+﻿<FightSkills><List>
+
+	<Skill Name="xian_asd_HealthSkill"><!--恢复技能基础模板 --> 
+		<DisplayName>仙·回春诀</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Health</Kind>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>0.5</SingTime>
+		<CD>3</CD>
+		<LingCost>0</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng7</CastAni>
+		<Value>100</Value>
+		<TargetCamp>Friendly</TargetCamp>
+		<!-- <ClassName>lua</ClassName> -->
+		<!-- <ClassName>shouge</ClassName> -->
+		<Shape>Single</Shape>
+		<SelectType>Self</SelectType>
+		<HitEffect>48</HitEffect>
+	</Skill>
+
+	<Skill Name="xian_asd_DamageSkill">
+		<DisplayName>仙·烈焰决</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<Element>Huo</Element>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>0</SingTime>
+		<CD>0</CD>
+		<LingCost>10</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng4</CastAni>
+		<Value>1</Value>
+		<TargetCamp>Enemy</TargetCamp>
+		
+		<Shape>Single</Shape>
+		<SelectType>Target</SelectType>
+		<HitEffect>39</HitEffect>
+	</Skill>
+
+	<Skill Name="xian_asd_quan">
+		<DisplayName>水雷</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Damage</Kind>
+		<Element>Chaos</Element>
+		<ClassName>xianshuibaoasd</ClassName>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>0</SingTime>
+		<CD>5.0</CD>
+		<LingCost>1000</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng4</CastAni>
+		<Value>0</Value>
+		<TargetCamp>Enemy</TargetCamp>
+		<Shape>Missile</Shape>
+		<SelectType>AllNpc</SelectType>
+		<MissileEffect>200001</MissileEffect>
+		<BombEffect>200002</BombEffect>
+		<HitEffect>200000</HitEffect>
+		<Missile>	<!--弹道数据，贝塞尔曲线的四个参数-->
+			<p1>0</p1>
+			<p2>5</p2>
+			<p3>5</p3>
+			<p4>0</p4>
+			<BombRadius>10</BombRadius>
+		</Missile>
+	</Skill>
+	
+	<Skill Name="xian_asd_penhuo">
+		<DisplayName>仙·喷火</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Element>Huo</Element>
+		<Kind>Damage</Kind>
+		<ClassName>xianasdnashuishu</ClassName>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>0</SingTime>
+		<CD>5</CD>
+		<LingCost>1000</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng4</CastAni>
+		<Value>0</Value>
+		<SelectType>Target</SelectType>
+		<TargetCamp>Enemy</TargetCamp>
+		<Shape>Single</Shape>
+		<HitEffect>39</HitEffect>
+		<Radius>10</Radius>
+	</Skill>
+
+	<Skill Name="xian_FightSkill_Zhen_asd">
+		<DisplayName>仙·涅槃</DisplayName>
+		<Tip>恢复阵法的稳定度</Tip>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Script</Kind>
+		<ClassName>xianzhenaddstabilityasd</ClassName>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>1.1</SingTime>
+		<LingCost>0</LingCost>
+		<SingAni>LJjineng10</SingAni>
+		<CastAni>LJjineng7</CastAni>
+		<Value>5</Value>
+		<Value2>15</Value2>
+		<TargetCamp>Friendly</TargetCamp>
+		<Icon>res/Sprs/ui/icon_fashuzengqiang01</Icon>
+		<Shape>Single</Shape>
+		<SelectType>Self</SelectType>
+		<HitEffect>48</HitEffect>
+	</Skill>
+	
+	<Skill Name="xian_asd_SheildSkill_buxiuzhili"> 
+		<DisplayName>不朽之力清除一切伤势</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Kind>Sheild</Kind>
+		<ClassName>xianasdbuxiuzhili</ClassName>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>0</SingTime>
+		<CD>45</CD>
+		<LingCost>5200</LingCost>
+		<SingAni>assemble</SingAni>
+		<CastAni>LJjineng10</CastAni>
+		<Value>0.8</Value>
+		<Value2>15</Value2>
+		<TargetCamp>Friendly</TargetCamp>
+		
+		<Shape>Single</Shape>
+		<SelectType>Self</SelectType>
+		<HitEffect>63</HitEffect>
+	</Skill>
+	
+	<Skill Name="xian_asd_guangqiu_bomb"><!--爆炸-->
+		<DisplayName>光球</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Element>Tu</Element>
+		<Kind>Damage</Kind>
+        <LingCost>52</LingCost>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>0</SingTime>
+        <CD>45</CD>
+		<ClassName>other_broken</ClassName>
+		<Value>150</Value>
+		<Radius>3</Radius>
+		<SelectType>SelectPoint</SelectType>
+		<Shape>Aoe</Shape>
+		<BombEffect>52</BombEffect>
+	</Skill>
+	
+	<Skill Name="xian_asd_fashu_guishou">
+		<DisplayName>鬼手</DisplayName>
+		<IsTemplate>0</IsTemplate>
+		<Element>Chaos</Element>
+		<Kind>Damage</Kind>
+		<LingCost>520</LingCost>
+		<ShowInUI>1</ShowInUI>
+		<SingTime>0</SingTime>
+		<CD>4</CD>
+		<ClassName>xianasdfashuguishou</ClassName>
+		<Value>10</Value>
+		<Radius>3</Radius>
+		<SelectType>SelectPoint</SelectType>
+		<Shape>Aoe</Shape>
+	</Skill>
+</List></FightSkills>

@@ -1,0 +1,7 @@
+﻿<ZhenSlotDefs><List>
+	<!-- lv0 -->
+	<Def Name="xian_asd_None" DisplayName="仙">
+		<Lv>1</Lv>
+		<SlotType>xian</SlotType> 
+	</Def>
+</List></ZhenSlotDefs>

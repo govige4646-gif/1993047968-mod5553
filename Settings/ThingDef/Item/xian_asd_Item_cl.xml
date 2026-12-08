@@ -1,0 +1,218 @@
+<ThingDefs><List>
+	<ThingDef Type="Item" Name="xian_asd_sks" Parent="RockBase">
+	<TexPath>res\Sprs\object\object_lingshi01</TexPath>
+	<ThingName>时空砂</ThingName>	
+	<Desc>时空长河中获得。</Desc>
+	<Rate>12</Rate>
+	<Beauty>150</Beauty>
+	<NoElementKind>1</NoElementKind>
+	<ElementKind>None</ElementKind>
+	<Item Lable="LingStone">
+		<PhysicalLables>
+			<li>Heavy1</li>
+			<li>Hard1</li>
+		</PhysicalLables>
+		<BeMaterial>
+				<NamePrefix>时空</NamePrefix>
+				<CostMultiplier>1</CostMultiplier>
+				<WorkSpeedCoefficientWhenBeMain>1.4</WorkSpeedCoefficientWhenBeMain>
+				<ElementPowerWhenBeMain>0</ElementPowerWhenBeMain>
+				<LingNumberRate>1</LingNumberRate>
+				<MaxHitPointsPerNum>20000</MaxHitPointsPerNum>
+				<RateWhenBeMain>12</RateWhenBeMain>
+		</BeMaterial>
+	</Item>
+	<Ling>
+		<AddionLing>0</AddionLing>
+		<AddionRadius>0</AddionRadius>
+		<AddionFailing>0</AddionFailing>
+		<AddionFailRadius>0</AddionFailRadius>
+		
+		<Attenuation>0</Attenuation>
+		<Absorption>0</Absorption>
+		<Accommodate>0</Accommodate>
+
+		<LingNum>100000000</LingNum>
+	</Ling>
+	<Element>
+		<Kind>None</Kind>
+		<Value>0</Value>         
+		<Radius>1</Radius>
+		<Failing>0</Failing>
+		<FailRadius>0</FailRadius>
+	</Element>
+	
+	<Light>
+		<Value>30</Value>
+		<Failing>0.6</Failing>
+		<FailRadius>1</FailRadius>
+		<Radius>2</Radius>
+		<Color>358BA7FF</Color>
+	</Light>
+	<StoryBnts>
+		<li Name="炼器" Desc="蓝色星云" Appoint="2" Story="xian_Story_asd_lzctzhp" Cost="1" Icon="res/Sprs/ui/icon_hand"/>
+	</StoryBnts>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="xian_asd_ItemBase">
+		<MaxStack>999</MaxStack>
+		<TileID>0</TileID>
+		<TexPath></TexPath>
+		<TexScale>0.8</TexScale>
+		
+		<Desc>Desc.</Desc>
+		<SelectAble>1</SelectAble>
+		<VisualAble>1</VisualAble>
+		
+		<FilthLeaving></FilthLeaving>
+		<CastShadow>0</CastShadow>
+		<Beauty>0</Beauty>
+		<UseHitPoints>0</UseHitPoints>
+		<MaxHitPoints>100</MaxHitPoints>
+		<GrowAble>0</GrowAble>
+		<Rate>0</Rate>
+		<Flammability>
+			<Flammability>0</Flammability>
+			<FlameSpawnThingDef></FlameSpawnThingDef>
+			<FlameSpawnChance>0</FlameSpawnChance>
+			<BurningPoint>1000</BurningPoint>
+		</Flammability>
+		<ColliderKind>Slow</ColliderKind>
+		<Collider>
+			<!--(0Empty 1Base) 2EmptyCenter 4EmptyWorkspace-->
+			<Data>
+			[3]
+			</Data>
+		</Collider>
+		<Item Kind="Material">
+			<NotFengshuiItem>1</NotFengshuiItem>
+			<FabaoSuffix>灵宝</FabaoSuffix>
+			<FuelMultiplier>1</FuelMultiplier>
+			
+			<BeMaterial>
+				<CostMultiplier>1</CostMultiplier>
+				
+				<SharpDamageMultiplier>0</SharpDamageMultiplier>
+				<BluntDamageMultiplier>1</BluntDamageMultiplier>
+				<LingDamageMultiplier>1</LingDamageMultiplier>
+				<AttackSpeedWhenBeMain>0.2</AttackSpeedWhenBeMain>
+				
+				<SharpDefenceMultiplier>1</SharpDefenceMultiplier>
+				<BluntDefenceMultiplier>1</BluntDefenceMultiplier>
+				<LingDefenceMultiplier>1</LingDefenceMultiplier>
+				<ColdInsulationMultiplier>1</ColdInsulationMultiplier>
+				<HeatInsulationMultiplier>1</HeatInsulationMultiplier>
+				
+				<MaxHitPointsPerNum>10</MaxHitPointsPerNum>
+				<LingNumberRate>0.3</LingNumberRate>
+				<FlammabilityWhenBeMain>1</FlammabilityWhenBeMain>
+				<BeautyWhenBeMain>1</BeautyWhenBeMain>
+				
+				<WorktoMakeRate>1</WorktoMakeRate>
+				<WorktoBuildRate>1</WorktoBuildRate>
+			</BeMaterial>
+			 <!-- 
+			<BeMade>
+				<WorkToMake>1</WorkToMake>
+				<Quality>0</Quality>
+				<ArtDesc></ArtDesc>
+				<Condition>
+						<Skills>
+							<Skill name = "sss" level="1"/>
+						</Skills>
+						<Researchs>
+							<Research name = "sss" level="1"/>
+						</Researchs>
+				</Condition>
+				<StuffCategories>
+					<Stuff name = "Metallic"/>
+				</StuffCategories>
+				<CostStuffCount>5</CostStuffCount>
+				<CostItems>
+					<Item name = "wheat" count = "1"/>
+				</CostItems>
+			</BeMade> 
+			<Food>
+				<EatDirectable>0</EatDirectable>
+				<Nutrition>1</Nutrition>
+				<Poisonousness>0</Poisonousness>
+				<FunAddion>1</FunAddion>
+			</Food>
+			-->
+			<Rot>
+				<RotSpeed>0</RotSpeed>
+				<DaysToRotStart>0</DaysToRotStart>
+				<DestroyThing>Item_Garbage</DestroyThing>
+				<TempMin>0</TempMin>
+				<LingMax>0</LingMax>
+			</Rot>
+			<Prices>
+				<TalkType>6</TalkType>
+				<BaseCount>1</BaseCount>
+				<li PriceTag="School">
+					<BuyPrice Value="99999"/>
+					<SalePrice Value="0" />
+				</li>
+				<li PriceTag="Trade">
+					<BuyPrice Value="99999" />
+					<SalePrice Value="0" />
+				</li>
+				<li PriceTag="Auction">
+					<BuyPrice Value="99999" />
+					<SalePrice Value="0" />
+				</li>
+			</Prices>
+		</Item>
+	</ThingDef>
+	
+	<ThingDef Type="Item" Name="xian_asd_id_yaodan" Parent="xian_asd_ItemBase">
+		<ThingName>妖丹</ThingName>
+		<Desc>妖丹</Desc>
+		<TexPath>Spr\Object\wuping\xian_asd_yaodan.png</TexPath>
+		<Rate>9</Rate>
+		<Beauty>7</Beauty>
+		<ElementKind>None</ElementKind>
+		<Item Lable="Treasure">
+			<PhysicalLables>
+				<li>Light1</li>
+				<li>Hard2</li>
+				<li>Smooth2</li>
+			</PhysicalLables>
+			<Fengshui>
+				<AddV>5</AddV>
+				<ElementKind>None</ElementKind>
+				<ElementPower>0</ElementPower>
+				<RoomKind>None</RoomKind>
+				<RoomLevel>0</RoomLevel>
+				<Localtion>None</Localtion>
+				<Specials>
+					
+				</Specials>
+				<Modifiers>
+					
+				</Modifiers>
+			</Fengshui>	
+			<NotRandom>1</NotRandom>
+			<Equip>
+				<!-- <Modifier>xian_SP_FSZhenWu_4</Modifier> -->
+			</Equip>
+		</Item>
+		<Ling>
+			<AddionLing>0</AddionLing>
+			<AddionRadius>0</AddionRadius>
+			<AddionFailing>0</AddionFailing>
+			<AddionFailRadius>0</AddionFailRadius>
+			
+			<Attenuation>0</Attenuation>
+			<Absorption>0</Absorption>
+			<Accommodate>100</Accommodate>
+		</Ling>
+		<Light>
+			<Value>10</Value>
+			<Failing>0</Failing>
+			<FailRadius>2</FailRadius>
+			<Radius>5</Radius>
+			<Color>EE0000</Color>
+		</Light>
+	</ThingDef>
+</List></ThingDefs>
